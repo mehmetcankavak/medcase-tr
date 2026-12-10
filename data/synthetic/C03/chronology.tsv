@@ -1,0 +1,14 @@
+date	time	event	source
+2025-04-09		Nöroloji Servisine inme nedeniyle yatış, düşme riski yüksek	C03-D02
+2025-04-11	22:00	Kenarlıklar kaldırıldı, hasta konfüze	C03-D03
+2025-04-12	01:30	Hastanın altı değiştirildi	C03-D03
+2025-04-12	02:15	Hastanın yataktan düşmesi (tahmini)	C03-D02
+2025-04-12	02:40	Hasta yerde bulundu	C03-D02
+2025-04-12	02:45	Nöbetçi hekime haber verildi	C03-D02
+2025-04-12	03:10	Nöbetçi hekim muayenesi, kalça grafisi ve kranial BT istemi	C03-D03
+2025-04-12	03:35	Kranial BT ve kalça grafisi: sağ femur boyun kırığı	C03-D04
+2025-04-12	06:10	Ortopedi konsültasyonu istendi	C03-D05
+2025-04-12	09:30	Ortopedi değerlendirmesi, cilt traksiyonu	C03-D05
+2025-04-14	10:20	Sağ parsiyel kalça protezi ameliyatı	C03-D05
+2025-04-25		Hasta yakını şikâyet dilekçesi	C03-D01
+2025-05-06		Gece nöbetçi hemşiresinin ifadesi alındı	C03-D06

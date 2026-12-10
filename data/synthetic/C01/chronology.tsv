@@ -1,0 +1,13 @@
+date	time	event	source
+2025-01-14	22:10	Acil Servise karın ağrısıyla ilk başvuru	C01-D02
+2025-01-14		Akut gastroenterit ön tanısı, metoklopramid ve parasetamol IV	C01-D02
+2025-01-14	23:15	Acil Servisten taburcu	C01-D02
+2025-01-15	16:30	Acil Servise ikinci başvuru, ateş ve peritonit bulguları	C01-D03
+2025-01-15	17:20	Kontrastlı batın BT	C01-D04
+2025-01-15	17:48	BT raporu: perfore apandisit, lokal peritonit	C01-D04
+2025-01-15	17:55	Genel Cerrahi konsültasyonu	C01-D03
+2025-01-15	19:45	Laparotomi ve apendektomi	C01-D06
+2025-01-15	22:30	Genel Cerrahi Servisine yatış (ameliyat sonrası)	C01-D05
+2025-01-19		Dren çekildi	C01-D06
+2025-01-21		Taburcu	C01-D06
+2025-02-03		Hasta yakını şikâyet dilekçesi	C01-D01

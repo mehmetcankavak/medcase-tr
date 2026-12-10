@@ -1,0 +1,22 @@
+KUZEYKENT DEVLET HASTANESİ
+MİKROBİYOLOJİ LABORATUVARI
+KÜLTÜR VE ANTİBİYOGRAM RAPORU
+
+Hasta: Elif Kaya, 29 yaş
+Numune türü: Yara akıntısı (sezaryen kesi yeri)
+Numune alım tarihi: 09.09.2025
+Sonuç tarihi: 12.09.2025
+
+Üreyen mikroorganizma: Staphylococcus aureus (bol üreme)
+Metisilin direnci: Pozitif (MRSA)
+
+Antibiyogram:
+Sefazolin: Dirençli
+Klindamisin: Dirençli
+Trimetoprim-sulfametoksazol: Duyarlı
+Vankomisin: Duyarlı (MİK 1 µg/mL)
+Linezolid: Duyarlı
+
+Not: Sonuç 12.09.2025 tarihinde saat 11:20'de Kadın Doğum Servisi sorumlu hekimine ve Enfeksiyon Kontrol Komitesine bildirilmiştir.
+
+Mikrobiyoloji uzmanı: Uzm. Dr. Deniz Akın

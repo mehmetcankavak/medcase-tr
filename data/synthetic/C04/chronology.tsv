@@ -1,0 +1,17 @@
+date	time	event	source
+2025-06-07	03:05	Acil Servise göğüs ağrısıyla başvuru	C04-D02
+2025-06-07	03:08	Triaj: sarı alan, "mide yanması" kaydı	C04-D02
+2025-06-07	03:50	Hekim muayenesi	C04-D02
+2025-06-07	03:52	İlk EKG: anterior ST elevasyonu	C04-D02
+2025-06-07		STEMI tanısı, asetilsalisilik asit, klopidogrel, heparin	C04-D02
+2025-06-07	03:58	Troponin numunesi alındı	C04-D03
+2025-06-07	04:00	Kardiyoloji telefonla arandı	C04-D02
+2025-06-07	04:15	Kateter laboratuvarı ekibi evden çağrıldı	C04-D04
+2025-06-07	04:40	Troponin I 2.840 ng/L (kritik)	C04-D03
+2025-06-07	05:10	Kardiyoloji değerlendirmesi, ekokardiyografi	C04-D04
+2025-06-07	05:50	Kateter laboratuvarı hazır	C04-D04
+2025-06-07	06:30	Koroner anjiyografi başladı	C04-D05
+2025-06-07	06:52	LAD balon şişirme ve stent	C04-D05
+2025-06-07	07:25	İşlem bitti, Koroner Yoğun Bakıma devir	C04-D05
+2025-06-16		Hasta yakını şikâyet dilekçesi	C04-D01
+2025-07-18		Bilirkişi raporu	C04-D06
