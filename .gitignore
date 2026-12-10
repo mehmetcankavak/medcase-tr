@@ -20,3 +20,4 @@ wandb/
 # Secrets and OS files
 .env
 .DS_Store
+.venv-labelstudio/

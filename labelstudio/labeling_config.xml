@@ -1,0 +1,14 @@
+<View>
+  <Header value="MedCase-TR etiketleme kılavuzu v1: https://claude.ai/artifact/A8JtqDg9qi5fmf2aPuuapt"/>
+  <Labels name="label" toName="text">
+    <Label value="TARİH" background="#4e79a7" hotkey="1"/>
+    <Label value="SAAT" background="#76b7b2" hotkey="2"/>
+    <Label value="BİRİM" background="#59a14f" hotkey="3"/>
+    <Label value="KİŞİ_ROLÜ" background="#edc948" hotkey="4"/>
+    <Label value="İŞLEM" background="#f28e2b" hotkey="5"/>
+    <Label value="TANI" background="#e15759" hotkey="6"/>
+    <Label value="İLAÇ" background="#b07aa1" hotkey="7"/>
+  </Labels>
+  <Text name="text" value="$text" granularity="word"/>
+  <TextArea name="note" toName="text" perRegion="true" editable="true" placeholder="Belirsiz ise not düş" maxSubmissions="1"/>
+</View>

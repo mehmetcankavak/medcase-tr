@@ -1,0 +1,242 @@
+[
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ BAŞHEKİMLİĞİNE\n\nKonu: Eşimin acil serviste yanlış tanıyla taburcu edilmesi hakkında şikâyet\n\nEşim Ayşe Demir 14.01.2025 tarihinde saat 22:10'da şiddetli karın ağrısı şikâyetiyle hastanenizin Acil Servisine başvurmuştur. Muayene eden nöbetçi hekim herhangi bir tetkik istemeden ağrı kesici iğne yaptırmış ve \"mide üşütmesi\" diyerek eşimi yaklaşık bir saat sonra eve göndermiştir.\n\nErtesi gün öğleden sonra ağrıları dayanılmaz hâle gelince tekrar Acil Servise geldik. Bu kez çekilen tomografide apandisitin patladığı söylendi ve eşim aynı akşam acil ameliyata alındı. Eşim bir hafta Genel Cerrahi Servisinde yattı, karnında hâlâ büyük bir yara izi var.\n\nİlk başvuruda kan tahlili veya ultrason yapılsaydı apandisitin patlamadan teşhis edileceğini düşünüyorum. İlgili hekim hakkında gerekli incelemenin yapılmasını ve tarafıma bilgi verilmesini arz ederim.\n\n03.02.2025\n\nHasta yakını (eşi): Murat Demir\nAdres: Kuzeykent, Lale Sokak No: 7\n",
+   "doc_id": "C01-D01",
+   "case_id": "C01",
+   "doc_type": "sikayet_dilekcesi"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ\nACİL SERVİS MUAYENE NOTU\n\nHasta: Ayşe Demir, 34 yaş, kadın\nProtokol No: 2025-004512\nBaşvuru tarihi ve saati: 14.01.2025, 22:10\nTriaj: Sarı alan\n\nŞikâyet: Yaklaşık 6 saattir devam eden karın ağrısı, bulantı, bir kez kusma.\n\nÖykü: Ağrı göbek çevresinde başlamış, yaygın karakterde. Ateş tarif etmiyor. Akşam yemeğinde dışarıda yemek yediğini belirtiyor. Bilinen hastalığı ve ilaç alerjisi yok.\n\nFizik muayene: Genel durum iyi, bilinç açık. Ateş 37,4 °C, nabız 96/dk, TA 120/75 mmHg. Batın: yaygın hassasiyet mevcut, defans ve rebound yok. Bağırsak sesleri normoaktif.\n\nDeğerlendirme: Ön tanı akut gastroenterit.\n\nTedavi: Metoklopramid 10 mg IV ve parasetamol 1 g IV verildi. 23:05'te hasta ağrısının azaldığını ifade etti.\n\nSonuç: Hasta 23:15'te önerilerle taburcu edildi. Ağrının artması, ateş veya kusma olması hâlinde tekrar başvurması söylendi.\n\nNöbetçi hekim: Dr. Can Aksoy (pratisyen hekim)\n",
+   "doc_id": "C01-D02",
+   "case_id": "C01",
+   "doc_type": "acil_muayene_notu_1"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ\nACİL SERVİS MUAYENE NOTU\n\nHasta: Ayşe Demir, 34 yaş, kadın\nProtokol No: 2025-004698\nBaşvuru tarihi ve saati: 15.01.2025, 16:30\nTriaj: Kırmızı alan\n\nŞikâyet: Dünden beri süren ve giderek artan karın ağrısı, ateş. Hasta bir gün önce aynı şikâyetle başvurmuş ve gastroenterit ön tanısıyla taburcu edilmiş.\n\nFizik muayene: Genel durum orta. Ateş 38,6 °C, nabız 118/dk, TA 100/60 mmHg. Batın: sağ alt kadranda belirgin hassasiyet, yaygın defans ve rebound mevcut.\n\nTetkik: Tam kan sayımı, CRP ve biyokimya istendi. Lökosit 18.400/µL, CRP 186 mg/L. Saat 17:20'de kontrastlı batın BT çekildi.\n\nDeğerlendirme: BT sonucunda perfore apandisit ve lokal peritonit saptandı.\n\nPlan: 17:55'te Genel Cerrahi konsültasyonu istendi. Seftriakson 2 g IV ve metronidazol 500 mg IV başlandı. Hasta oral alımı kesilerek ameliyata hazırlandı.\n\nAcil tıp uzmanı: Dr. Selin Koç\n",
+   "doc_id": "C01-D03",
+   "case_id": "C01",
+   "doc_type": "acil_muayene_notu_2"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ\nRADYOLOJİ BÖLÜMÜ\nBİLGİSAYARLI TOMOGRAFİ RAPORU\n\nHasta: Ayşe Demir, 34 yaş\nİstem yapan birim: Acil Servis\nTetkik: Kontrastlı tüm batın BT\nÇekim tarihi ve saati: 15.01.2025, 17:20\nRapor tarihi ve saati: 15.01.2025, 17:48\n\nBulgular: Apendiks çapı 14 mm olup duvarında kontrast tutulumu ve süreklilik kaybı izlenmektedir. Apendiks lümeninde 8 mm çaplı apendikolit mevcuttur. Periçekal alanda yaygın yağ dokusu kirlenmesi ve serbest sıvı izlenmiştir. Pelvik bölgede 3 x 2 cm boyutunda sınırlı sıvı koleksiyonu (erken apse ile uyumlu) görülmüştür. Serbest hava izlenmemiştir.\n\nSonuç: Perfore akut apandisit, lokal peritonit ve erken pelvik apse ile uyumlu bulgular.\n\nRadyoloji uzmanı: Dr. Burak Şen\n",
+   "doc_id": "C01-D04",
+   "case_id": "C01",
+   "doc_type": "bt_raporu"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ\nGENEL CERRAHİ SERVİSİ\nHEMŞİRE GÖZLEM NOTU\n\nHasta: Ayşe Demir, Yatak No: 12\n\n15.01.2025, 22:30: Hasta ameliyathaneden servise alındı. Bilinci açık, oryantasyonu tam. Batında pansuman kapalı ve kuru. Batın içi dren mevcut, drenden 40 cc seröhemorajik geliş var. Ateş 37,8 °C, nabız 104/dk.\n\n16.01.2025, 02:00: Hasta ağrı tarifledi (VAS 7). Hekim istemiyle tramadol 50 mg IV verildi. 02:45'te ağrı skoru 3'e geriledi.\n\n16.01.2025, 08:00: Ateş 37,5 °C. Seftriakson ve metronidazol tedavisi saatinde verildi. Hasta mobilize edildi, yatak kenarında oturtuldu.\n\n16.01.2025, 14:00: Sıvı diyete başlandı, hasta tolere etti. Drenden toplam 110 cc geliş oldu.\n\nSorumlu hemşire: Zeynep Kurt\n",
+   "doc_id": "C01-D05",
+   "case_id": "C01",
+   "doc_type": "hemsire_gozlem_notu"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ\nGENEL CERRAHİ SERVİSİ\nEPİKRİZ\n\nHasta: Ayşe Demir, 34 yaş, kadın\nYatış tarihi: 15.01.2025\nTaburcu tarihi: 21.01.2025\n\nYatış nedeni: Perfore akut apandisit, lokal peritonit.\n\nÖykü: Hasta 14.01.2025 tarihinde karın ağrısı ile Acil Servise başvurmuş, akut gastroenterit ön tanısıyla semptomatik tedavi verilerek taburcu edilmiş. Ertesi gün şikâyetlerinin artması üzerine tekrar başvurmuş; çekilen BT'de perfore apandisit saptanmıştır.\n\nYapılan işlemler: 15.01.2025 tarihinde saat 19:45'te genel anestezi altında laparotomi, apendektomi ve batın lavajı uygulandı. Pelvik bölgeye dren yerleştirildi. Ameliyat 20:55'te sonlandı.\n\nSeyir: Postoperatif dönemde seftriakson ve metronidazol tedavisine devam edildi. Postoperatif 2. günde ateşi düştü. 19.01.2025 tarihinde dren çekildi. Yara yerinde enfeksiyon bulgusu gelişmedi.\n\nPatoloji: Akut flegmonöz ve perfore apandisit.\n\nTaburcu önerileri: Amoksisilin-klavulanat 1 g günde 2 kez 7 gün. 10 gün sonra Genel Cerrahi polikliniğine kontrol.\n\nGenel Cerrahi uzmanı: Op. Dr. Hakan Yıldız\n",
+   "doc_id": "C01-D06",
+   "case_id": "C01",
+   "doc_type": "epikriz"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ BAŞHEKİMLİĞİNE\n\nKonu: Alerjim bilindiği hâlde bana penisilin grubu ilaç verilmesi\n\nBen Mehmet Arslan, 03.03.2025 tarihinde zatürre nedeniyle hastanenizin Dahiliye Servisine yatırıldım. Acil Serviste ve servise yatışımda penisilin alerjim olduğunu birkaç kez söyledim, bu durum kayıtlara da yazıldı.\n\n05.03.2025 sabahı saat 8 civarında bana serum içinde yeni bir antibiyotik takıldı. İlaç başladıktan birkaç dakika sonra nefesim daraldı, vücudumu kızarıklık kapladı ve bayıldım. Gözümü yoğun bakımda açtım. Daha sonra bana verilen ilacın penisilin grubundan olduğunu öğrendim.\n\nYaşadığım olay hayatımı tehlikeye atmıştır. İlacı yazan hekim ve ilacı uygulayan hemşire hakkında soruşturma açılmasını talep ederim.\n\n18.03.2025\n\nHasta: Mehmet Arslan\nTel: 0 (5xx) xxx xx xx\n",
+   "doc_id": "C02-D01",
+   "case_id": "C02",
+   "doc_type": "sikayet_dilekcesi"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ\nACİL SERVİS MUAYENE NOTU\n\nHasta: Mehmet Arslan, 58 yaş, erkek\nProtokol No: 2025-009871\nBaşvuru tarihi ve saati: 03.03.2025, 10:40\nTriaj: Sarı alan\n\nŞikâyet: 4 gündür ateş, öksürük, balgam ve nefes darlığı.\n\nÖzgeçmiş: Tip 2 diabetes mellitus, metformin 1000 mg günde 2 kez kullanıyor.\nALERJİ: PENİSİLİN (hasta 2019 yılında amoksisilin sonrası yaygın döküntü ve nefes darlığı tarifliyor).\n\nFizik muayene: Ateş 38,9 °C, nabız 108/dk, solunum sayısı 24/dk, SpO2 %91 (oda havası). Sağ akciğer alt zonda raller mevcut.\n\nTetkik: Akciğer grafisinde sağ alt lobda konsolidasyon. Lökosit 15.200/µL, CRP 142 mg/L.\n\nDeğerlendirme: Toplum kökenli pnömoni.\n\nPlan: Penisilin alerjisi nedeniyle beta-laktam dışı tedavi planlandı. Levofloksasin 750 mg IV başlandı, nazal kanülle 2 L/dk oksijen verildi. Hasta 13:20'de Dahiliye Servisine yatırıldı. Alerji bilgisi yatış formuna ve hasta bilekliğine işlendi.\n\nAcil tıp uzmanı: Dr. Selin Koç\n",
+   "doc_id": "C02-D02",
+   "case_id": "C02",
+   "doc_type": "acil_muayene_notu"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ\nDAHİLİYE SERVİSİ\nHEMŞİRE GÖZLEM NOTU\n\nHasta: Mehmet Arslan, Yatak No: 7\nAlerji: Penisilin (kırmızı bileklik takılı)\n\n05.03.2025, 07:40: Sabah vizitinde tedavi değişikliği yapıldığı bildirildi. Yeni istem: ampisilin-sulbaktam 3 g IV, 6 saatte bir.\n\n05.03.2025, 08:00: Ampisilin-sulbaktam 3 g, 100 cc serum fizyolojik içinde IV infüzyon olarak başlandı.\n\n05.03.2025, 08:12: Hasta nefes darlığı ve kaşıntı tarifledi. Yüz ve gövdede yaygın ürtiker, dudaklarda ödem gözlendi. TA 80/45 mmHg, nabız 132/dk, SpO2 %84. İnfüzyon hemen durduruldu, servis hekimine haber verildi.\n\n05.03.2025, 08:15: Hekim istemiyle adrenalin 0,5 mg IM, metilprednizolon 40 mg IV ve feniramin 45,5 mg IV uygulandı. Maske ile 10 L/dk oksijen başlandı.\n\n05.03.2025, 08:40: TA 105/65 mmHg, SpO2 %93. Hasta 09:10'da Dahili Yoğun Bakım Ünitesine devredildi.\n\nSorumlu hemşire: Gül Tekin\nUygulayan hemşire: Esra Polat\n",
+   "doc_id": "C02-D03",
+   "case_id": "C02",
+   "doc_type": "hemsire_gozlem_notu"
+  }
+ },
+ {
+  "data": {
+   "text": "İFADE TUTANAĞI\n\nİfade veren: Esra Polat, Dahiliye Servisi hemşiresi\nİfade tarihi: 27.03.2025\nMuhakkik: Uzm. Dr. Levent Aydın\n\nSoru: 05.03.2025 tarihinde Mehmet Arslan isimli hastaya ampisilin-sulbaktam uygulamasını anlatınız.\n\nCevap: O sabah servisimizde 14 hasta vardı ve iki hemşire görev yapıyordu. Servis hekimi tedavi değişikliğini 07:35'te sisteme girdi, 07:40'ta bana sözlü olarak da bildirildi. İlacı hastane bilgi sisteminden gelen istem listesine göre hazırladım. Sistemde ilaç girilirken herhangi bir alerji uyarısı çıkmadı.\n\nSoru: Hastanın alerji bilekliğini kontrol ettiniz mi?\n\nCevap: Hastanın kırmızı bilekliği olduğunu biliyordum, ancak bilekliğin üzerinde hangi ilaca alerji olduğu yazılı değildi. Ampisilinin penisilin grubundan olduğunu o anda düşünemedim. Hasta reaksiyon gösterince infüzyonu hemen durdurdum ve hekime haber verdim.\n\nSoru: Eklemek istediğiniz bir şey var mı?\n\nCevap: Bilgi sisteminde ilaç-alerji uyarısının olmadığını, bunun düzeltilmesi gerektiğini belirtmek isterim.\n\nİfade veren: Esra Polat\nMuhakkik: Uzm. Dr. Levent Aydın\n",
+   "doc_id": "C02-D04",
+   "case_id": "C02",
+   "doc_type": "ifade_tutanagi_hemsire"
+  }
+ },
+ {
+  "data": {
+   "text": "İFADE TUTANAĞI\n\nİfade veren: Dr. Onur Çelik, Dahiliye asistan hekimi\nİfade tarihi: 27.03.2025\nMuhakkik: Uzm. Dr. Levent Aydın\n\nSoru: 05.03.2025 tarihinde hastanın antibiyotik tedavisini neden değiştirdiniz?\n\nCevap: 04.03.2025 tarihli kontrol tetkiklerinde CRP'nin 168 mg/L'ye yükseldiğini ve ateşin devam ettiğini gördüm. Sabah vizitinde sorumlu uzman hekimle görüşerek tedavinin genişletilmesine karar verdik. Ben istemi saat 07:35'te sisteme girdim.\n\nSoru: Hastanın penisilin alerjisi olduğunu biliyor muydunuz?\n\nCevap: Hastayı önceki gün nöbetten devralmıştım. Devir notunda alerji bilgisi yer almıyordu. Hastanın dosyasındaki acil muayene notunu o sabah okumadım. Bu benim eksikliğimdir.\n\nSoru: Reaksiyon sonrasında ne yaptınız?\n\nCevap: 08:13'te hemşire arkadaşım haber verdi. Hastaya anafilaksi tedavisini başlattım ve yoğun bakım konsültasyonu istedim.\n\nİfade veren: Dr. Onur Çelik\nMuhakkik: Uzm. Dr. Levent Aydın\n",
+   "doc_id": "C02-D05",
+   "case_id": "C02",
+   "doc_type": "ifade_tutanagi_hekim"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ\nDAHİLİYE SERVİSİ\nEPİKRİZ\n\nHasta: Mehmet Arslan, 58 yaş, erkek\nYatış tarihi: 03.03.2025\nTaburcu tarihi: 11.03.2025\nAlerji: Penisilin\n\nTanılar: Toplum kökenli pnömoni, ilaca bağlı anafilaksi, tip 2 diabetes mellitus.\n\nSeyir: Hasta Acil Servisten levofloksasin tedavisi ile servisimize yatırıldı. 05.03.2025 tarihinde tedavi ampisilin-sulbaktam olarak değiştirildi. İlk doz sırasında anafilaksi gelişti; adrenalin, steroid ve antihistaminik tedavisi uygulanarak Dahili Yoğun Bakım Ünitesine devredildi. Yoğun bakımda 2 gün izlenen hastanın hemodinamisi düzeldi ve 07.03.2025 tarihinde servise geri alındı.\n\nAntibiyotik tedavisi moksifloksasin 400 mg IV olarak düzenlendi. 09.03.2025 tarihli akciğer grafisinde konsolidasyonda gerileme izlendi. CRP 24 mg/L'ye düştü.\n\nTaburcu önerileri: Moksifloksasin 400 mg oral günde 1 kez 5 gün. Penisilin ve tüm beta-laktam antibiyotiklerden kaçınılması gerektiği hastaya ve yakınına anlatıldı. 1 hafta sonra Dahiliye polikliniği kontrolü.\n\nDahiliye uzmanı: Uzm. Dr. Nihan Er\n",
+   "doc_id": "C02-D06",
+   "case_id": "C02",
+   "doc_type": "epikriz"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ BAŞHEKİMLİĞİNE\n\nKonu: Annemin serviste yataktan düşerek kalçasını kırması\n\nAnnem Hatice Yılmaz (81 yaş) 09.04.2025 tarihinde inme nedeniyle Nöroloji Servisine yatırıldı. Annemin sol tarafı tutmuyor ve kendi başına hareket edemiyor. Bu durumu servis hemşirelerine defalarca söyleyerek yatak kenarlıklarının kaldırılmasını rica ettim.\n\n12.04.2025 gecesi refakatçi olarak yanında olamadım. Sabah aradığımda annemin gece yataktan düştüğünü ve kalçasının kırıldığını öğrendim. Bana verilen bilgiye göre annem yerde ne kadar kaldığı bilinmeden bulunmuştur.\n\nAnnem 14.04.2025 tarihinde kalça ameliyatı oldu. Yaşı nedeniyle bu ameliyat onun için çok riskliydi. Gece görevli personelin gerekli önlemleri almadığını düşünüyorum. Konunun araştırılmasını arz ederim.\n\n25.04.2025\n\nHasta yakını (kızı): Sevgi Yılmaz Aydemir\n",
+   "doc_id": "C03-D01",
+   "case_id": "C03",
+   "doc_type": "sikayet_dilekcesi"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ\nHASTA GÜVENLİĞİ OLAY BİLDİRİM FORMU\n\nBildirim tarihi: 12.04.2025\nOlay türü: Hasta düşmesi\nOlayın yeri: Nöroloji Servisi, Oda 304, Yatak 2\nOlayın tarihi ve saati: 12.04.2025, yaklaşık 02:15 (tahmini)\nFark edilme saati: 02:40\n\nHasta: Hatice Yılmaz, 81 yaş, kadın\nDüşme risk skoru (İtaki): 14 puan (yüksek risk), 09.04.2025 tarihinde değerlendirilmiş.\n\nOlayın tanımı: Gece rutin kontrolde hasta yatağın sol yanında yerde bulundu. Hastanın yatak kenarlıklarından biri indirilmiş durumdaydı. Hasta sağ kalçasında ağrı tarifliyordu. Başında yaralanma izlenmedi, bilinci yatış düzeyindeydi.\n\nYapılan müdahale: Hasta 3 personel yardımıyla yatağa alındı. Nöbetçi hekime 02:45'te haber verildi. Vital bulgular: TA 150/85 mmHg, nabız 98/dk.\n\nOlayın nedeni (bildirene göre): Saat 01:30'da hastanın altı değiştirilirken kenarlık indirilmiş, işlem sonrası kaldırılmamış olabilir.\n\nBildiren: Hemşire Derya Aslan\n",
+   "doc_id": "C03-D02",
+   "case_id": "C03",
+   "doc_type": "olay_bildirim_formu"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ\nNÖROLOJİ SERVİSİ\nHEMŞİRE GÖZLEM NOTU\n\nHasta: Hatice Yılmaz, Oda 304, Yatak 2\nTanı: Sağ orta serebral arter infarktı, sol hemiparezi\nDüşme riski: Yüksek\n\n11.04.2025, 22:00: Hastanın bilinci açık, konfüzyonu var. Sol üst ve alt ekstremitede kas gücü 2/5. Kenarlıklar kaldırıldı, çağrı zili eline verildi.\n\n12.04.2025, 01:30: Hastanın altı değiştirildi, pozisyonu verildi.\n\n12.04.2025, 02:40: Hasta yerde bulundu. Olay bildirim formu dolduruldu, nöbetçi hekime haber verildi.\n\n12.04.2025, 03:10: Nöbetçi hekim muayene etti. Sağ kalça grafisi ve kranial BT istendi. Parasetamol 1 g IV verildi.\n\n12.04.2025, 06:00: Hasta ağrı tarifliyor (VAS 6). Sağ bacakta dış rotasyon ve kısalık gözlendi. Ortopedi konsültasyonu istendi.\n\nGece nöbetçi hemşiresi: Derya Aslan\n",
+   "doc_id": "C03-D03",
+   "case_id": "C03",
+   "doc_type": "hemsire_gozlem_notu"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ\nRADYOLOJİ BÖLÜMÜ\nGÖRÜNTÜLEME RAPORU\n\nHasta: Hatice Yılmaz, 81 yaş\nİstem yapan birim: Nöroloji Servisi\nTetkik tarihi ve saati: 12.04.2025, 03:35\n\n1. Kontrastsız kranial BT\nBulgular: Sağ frontotemporal bölgede 09.04.2025 tarihli tetkikte de izlenen subakut infarkt alanı mevcuttur. Yeni kanama, kontüzyon veya kafatası kırığı izlenmemiştir.\n\n2. Pelvis ve sağ kalça grafisi\nBulgular: Sağ femur boynunda deplase kırık hattı izlenmektedir (Garden tip 4). Kemik yapılarda yaygın osteopeni mevcuttur.\n\nSonuç: Sağ femur boyun kırığı. Kranial BT'de akut travmatik patoloji saptanmamıştır.\n\nRadyoloji uzmanı: Dr. Burak Şen\n",
+   "doc_id": "C03-D04",
+   "case_id": "C03",
+   "doc_type": "radyoloji_raporu"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ\nORTOPEDİ VE TRAVMATOLOJİ KLİNİĞİ\nKONSÜLTASYON NOTU\n\nKonsültasyonu isteyen birim: Nöroloji Servisi\nKonsültasyon istem tarihi ve saati: 12.04.2025, 06:10\nDeğerlendirme tarihi ve saati: 12.04.2025, 09:30\n\nHasta: Hatice Yılmaz, 81 yaş\n\nDeğerlendirme: Gece yataktan düşme öyküsü olan hastanın sağ kalçasında ağrı, dış rotasyon ve kısalık mevcut. Grafide sağ femur boynunda deplase kırık (Garden tip 4) izlendi. Distal nörovasküler muayene doğal.\n\nÖneriler:\n1. Sağ alt ekstremiteye cilt traksiyonu uygulanması.\n2. Enoksaparin 4000 IU subkütan günde 1 kez başlanması.\n3. Anestezi ve Kardiyoloji konsültasyonları sonrası parsiyel kalça protezi planlanmaktadır.\n\n14.04.2025 ek not: Hasta Ortopedi Servisine devralındı. Saat 10:20'de spinal anestezi altında sağ parsiyel kalça protezi (bipolar hemiartroplasti) uygulandı. Ameliyat 11:45'te sorunsuz sonlandı.\n\nOrtopedi uzmanı: Op. Dr. Serkan Güneş\n",
+   "doc_id": "C03-D05",
+   "case_id": "C03",
+   "doc_type": "ortopedi_konsultasyon_notu"
+  }
+ },
+ {
+  "data": {
+   "text": "İFADE TUTANAĞI\n\nİfade veren: Derya Aslan, Nöroloji Servisi gece nöbetçi hemşiresi\nİfade tarihi: 06.05.2025\nMuhakkik: Uzm. Dr. Levent Aydın\n\nSoru: 12.04.2025 gecesi Nöroloji Servisindeki görev durumunuzu anlatınız.\n\nCevap: O gece serviste 22 hasta vardı ve ben tek hemşire olarak görevliydim. Bir hasta bakım personeli de vardı. Gece 01:30'da hasta bakım personeli ile birlikte Hatice Hanım'ın altını değiştirdik.\n\nSoru: İşlemden sonra yatak kenarlığını kaldırdınız mı?\n\nCevap: Ben kenarlığı kaldırdığımı düşünüyorum. Ancak o sırada başka bir odadan acil çağrı geldi ve hızlıca odadan çıktım. Kenarlığın tam kilitlenip kilitlenmediğini kontrol etmemiş olabilirim.\n\nSoru: Saat 01:30 ile 02:40 arasında hastayı kontrol ettiniz mi?\n\nCevap: Bu sürede 309 numaralı odadaki bir hastanın solunum sıkıntısı ile ilgilendim. Hatice Hanım'ın odasına 02:40'taki rutin kontrolde girdim.\n\nİfade veren: Derya Aslan\nMuhakkik: Uzm. Dr. Levent Aydın\n",
+   "doc_id": "C03-D06",
+   "case_id": "C03",
+   "doc_type": "ifade_tutanagi_hemsire"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ BAŞHEKİMLİĞİNE\n\nKonu: Babamın acil serviste geç müdahale görmesi\n\nBabam Kemal Öztürk (62 yaş) 07.06.2025 gecesi saat 3 sularında göğüs ağrısı ile hastanenizin Acil Servisine getirildi. Babamın daha önce kalp krizi geçirdiğini ve ağrısının sol koluna yayıldığını giriş masasında söyledik.\n\nBuna rağmen babam yaklaşık 45 dakika bekleme salonunda oturtuldu, kalp grafisi (EKG) ancak bu süreden sonra çekildi. Daha sonra kalp krizi geçirdiği anlaşıldı ve anjiyoya alındı. Kardiyoloji hekimi bize kalp kasında hasar oluştuğunu, erken gelinse bu hasarın daha az olabileceğini söyledi.\n\nAcil Serviste kalp krizi şüphesi olan bir hastanın bu kadar bekletilmesinin sorumlularının belirlenmesini talep ediyorum.\n\n16.06.2025\n\nHasta yakını (oğlu): Emre Öztürk\n",
+   "doc_id": "C04-D01",
+   "case_id": "C04",
+   "doc_type": "sikayet_dilekcesi"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ\nACİL SERVİS TRİAJ VE MUAYENE NOTU\n\nHasta: Kemal Öztürk, 62 yaş, erkek\nProtokol No: 2025-021356\nBaşvuru tarihi ve saati: 07.06.2025, 03:05\n\nTriaj (03:08): Şikâyet \"göğüs ağrısı, mide yanması\". Vital bulgular: TA 155/95 mmHg, nabız 92/dk, SpO2 %96. Triaj kategorisi: Sarı alan. Triaj sağlık memuru: Tuncay Er.\n\nMuayene (03:50): Hasta 2 saattir süren, baskı tarzında, sol kola yayılan göğüs ağrısı tarifliyor. Terleme mevcut. Özgeçmişinde 2019 yılında koroner arter hastalığı ve stent öyküsü var. Asetilsalisilik asit 100 mg ve atorvastatin 40 mg kullanıyor.\n\nEKG (03:52): V2-V5 derivasyonlarında 3 mm ST elevasyonu.\n\nDeğerlendirme: Akut anterior ST elevasyonlu miyokard enfarktüsü (STEMI).\n\nTedavi: Asetilsalisilik asit 300 mg çiğnetildi, klopidogrel 600 mg oral, heparin 5000 IU IV bolus verildi. 04:00'te Kardiyoloji nöbetçi hekimi telefonla arandı. Troponin istendi.\n\nAcil Servis nöbetçi hekimi: Dr. Can Aksoy\n",
+   "doc_id": "C04-D02",
+   "case_id": "C04",
+   "doc_type": "acil_triaj_ve_muayene_notu"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ\nBİYOKİMYA LABORATUVARI\nSONUÇ RAPORU\n\nHasta: Kemal Öztürk, 62 yaş, erkek\nİstem yapan birim: Acil Servis\nNumune alım tarihi ve saati: 07.06.2025, 03:58\nSonuç onay tarihi ve saati: 07.06.2025, 04:40\n\nTest                     Sonuç        Referans aralığı\nYüksek duyarlı troponin I  2.840 ng/L   < 34 ng/L     (KRİTİK)\nCK-MB                    48 µg/L       < 5 µg/L\nGlukoz                   186 mg/dL     70-100 mg/dL\nKreatinin                1,1 mg/dL     0,7-1,3 mg/dL\nPotasyum                 4,2 mmol/L    3,5-5,1 mmol/L\n\nKritik değer bildirimi: Troponin sonucu 04:42'de Acil Servis hemşiresi Nur Tan'a telefonla bildirilmiştir.\n\nLaboratuvar sorumlusu: Uzm. Dr. Aslı Kara\n",
+   "doc_id": "C04-D03",
+   "case_id": "C04",
+   "doc_type": "laboratuvar_sonuc_raporu"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ\nKARDİYOLOJİ KLİNİĞİ\nKONSÜLTASYON NOTU\n\nKonsültasyonu isteyen birim: Acil Servis\nTelefonla bildirim saati: 07.06.2025, 04:00\nDeğerlendirme saati: 07.06.2025, 05:10\n\nHasta: Kemal Öztürk, 62 yaş\n\nDeğerlendirme: Bilinen koroner arter hastalığı olan hastada yaklaşık 3,5 saattir süren tipik göğüs ağrısı mevcut. EKG'de anterior derivasyonlarda ST elevasyonu, troponin I 2.840 ng/L. Ekokardiyografide anterior duvarda hipokinezi, ejeksiyon fraksiyonu %40.\n\nTanı: Akut anterior STEMI.\n\nPlan: Hasta primer perkütan koroner girişim için Anjiyografi Ünitesine alınacaktır. Kateter laboratuvarı ekibi 04:15'te evden çağrılmış olup 05:50'de hazır olmuştur.\n\nKardiyoloji uzmanı: Uzm. Dr. Ferhat Yalçın\n",
+   "doc_id": "C04-D04",
+   "case_id": "C04",
+   "doc_type": "kardiyoloji_konsultasyon_notu"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ\nANJİYOGRAFİ ÜNİTESİ\nKORONER ANJİYOGRAFİ VE GİRİŞİM RAPORU\n\nHasta: Kemal Öztürk, 62 yaş\nİşlem tarihi: 07.06.2025\nİşlem başlangıç saati: 06:30\nBalon şişirme saati: 06:52\nİşlem bitiş saati: 07:25\n\nGiriş yolu: Sağ radyal arter\n\nBulgular: Sol ön inen arter (LAD) proksimalinde total tıkanıklık (TIMI 0 akım). 2019 yılında takılan sirkumfleks arter stentinde belirgin darlık yok. Sağ koroner arterde %30 plak.\n\nGirişim: LAD proksimal lezyona balon dilatasyonu sonrası 3,0 x 28 mm ilaç salınımlı stent implante edildi. İşlem sonunda TIMI 3 akım sağlandı.\n\nSonuç: Başarılı primer perkütan koroner girişim. Hasta Koroner Yoğun Bakım Ünitesine devredildi.\n\nİşlemi yapan: Uzm. Dr. Ferhat Yalçın (kardiyoloji uzmanı)\n",
+   "doc_id": "C04-D05",
+   "case_id": "C04",
+   "doc_type": "anjiyografi_raporu"
+  }
+ },
+ {
+  "data": {
+   "text": "BİLİRKİŞİ RAPORU\n\nDosya: Kuzeykent Devlet Hastanesi ön inceleme dosyası, hasta Kemal Öztürk\nBilirkişi: Prof. Dr. Ahmet Turan, kardiyoloji uzmanı\nRapor tarihi: 18.07.2025\n\nİnceleme konusu: 07.06.2025 tarihinde Acil Servise başvuran hastaya yapılan tıbbi müdahalenin zamanlaması.\n\nTespitler:\n1. Hasta 03:05'te başvurmuş, 03:08'de sarı alan olarak triaj edilmiştir. Göğüs ağrısı ile başvuran hastalarda ilk EKG'nin 10 dakika içinde çekilmesi önerilmektedir. Hastada ilk EKG 03:52'de, yani başvurudan 47 dakika sonra çekilmiştir.\n2. EKG'de STEMI saptanmasından sonra antiagregan ve antikoagülan tedavi uygun şekilde ve gecikmeden başlanmıştır.\n3. Kateter laboratuvarı ekibinin hazır olması 05:50'de, balon şişirme 06:52'de gerçekleşmiştir. İlk tıbbi temas ile balon arasındaki süre yaklaşık 3 saat 47 dakikadır; önerilen süre 90 dakikadır.\n\nDeğerlendirme: Triaj aşamasında göğüs ağrısının \"mide yanması\" olarak kaydedilmesi ve hastanın sarı alanda bekletilmesi tanının gecikmesine yol açmıştır. Gece saatlerinde kateter laboratuvarı ekibinin evden çağrılması ek gecikme yaratmıştır. Gecikmenin miyokard hasarının boyutuna katkıda bulunmuş olabileceği değerlendirilmiştir.\n\nBilirkişi: Prof. Dr. Ahmet Turan\n",
+   "doc_id": "C04-D06",
+   "case_id": "C04",
+   "doc_type": "bilirkisi_raporu"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ BAŞHEKİMLİĞİNE\n\nKonu: Sezaryen sonrası gelişen yara enfeksiyonu\n\nBen Elif Kaya, 02.09.2025 tarihinde hastanenizde sezaryen ile doğum yaptım. 04.09.2025 tarihinde taburcu edildim. Taburcu olurken yaramda kızarıklık olduğunu söylediğim hâlde bunun normal olduğu belirtildi.\n\n09.09.2025 tarihinde yüksek ateş ve yaramdan akıntı gelmesi üzerine Acil Servise başvurdum. Yaramın iltihaplandığı söylenerek tekrar yatırıldım, yaram açılarak temizlendi. Bir hafta daha hastanede kaldım ve bu sürede yeni doğan bebeğimi emziremedim.\n\nAmeliyat sırasında veya sonrasında gerekli hijyen kurallarına uyulmadığını ve koruyucu antibiyotiğin zamanında verilmediğini düşünüyorum. Durumun araştırılmasını talep ederim.\n\n24.09.2025\n\nHasta: Elif Kaya\n",
+   "doc_id": "C05-D01",
+   "case_id": "C05",
+   "doc_type": "sikayet_dilekcesi"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ\nKADIN HASTALIKLARI VE DOĞUM KLİNİĞİ\nAMELİYAT NOTU\n\nHasta: Elif Kaya, 29 yaş\nAmeliyat tarihi: 02.09.2025\nAmeliyat salonu: 2 No'lu Doğum Salonu\nAnestezi: Spinal anestezi\n\nAmeliyat başlangıç saati: 14:20\nBebeğin doğum saati: 14:31\nAmeliyat bitiş saati: 15:05\n\nEndikasyon: Fetal distres (kardiyotokografide geç deselerasyonlar), 39. gebelik haftası.\n\nİşlem: Pfannenstiel kesisi ile batına girildi. Alt segment transvers kesi ile 3.250 g ağırlığında, Apgar skoru 8-9 olan canlı erkek bebek doğurtuldu. Plasenta tam olarak çıkarıldı. Uterus iki kat sütüre edildi. Cilt subkutiküler sütür ile kapatıldı.\n\nAntibiyotik profilaksisi: Sefazolin 2 g IV, 16:15'te Kadın Doğum Servisinde uygulanmıştır.\n\nTahmini kan kaybı: 600 mL.\n\nKadın hastalıkları ve doğum uzmanı: Op. Dr. Gamze Aktaş\n",
+   "doc_id": "C05-D02",
+   "case_id": "C05",
+   "doc_type": "ameliyat_notu"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ\nKADIN DOĞUM SERVİSİ\nHEMŞİRE GÖZLEM NOTU\n\nHasta: Elif Kaya, Oda 210\n\n02.09.2025, 15:40: Hasta ameliyathaneden servise alındı. Bilinci açık, vital bulguları stabil. Pansuman kapalı ve kuru.\n\n02.09.2025, 16:15: Hekim istemiyle sefazolin 2 g IV uygulandı.\n\n03.09.2025, 09:00: Ateş 37,6 °C. Pansuman değiştirildi, yara yerinde hafif kızarıklık gözlendi. Hekime bilgi verildi.\n\n04.09.2025, 10:00: Ateş 37,4 °C. Yara kenarlarında kızarıklık devam ediyor, akıntı yok. Hekim vizitinde değerlendirildi, taburculuğuna karar verildi.\n\n04.09.2025, 12:30: Hasta yara bakımı ile ilgili sözlü ve yazılı bilgi verilerek taburcu edildi.\n\nSorumlu hemşire: Ebru Doğan\n",
+   "doc_id": "C05-D03",
+   "case_id": "C05",
+   "doc_type": "hemsire_gozlem_notu"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ\nACİL SERVİS MUAYENE NOTU\n\nHasta: Elif Kaya, 29 yaş, kadın\nProtokol No: 2025-034417\nBaşvuru tarihi ve saati: 09.09.2025, 20:25\nTriaj: Sarı alan\n\nŞikâyet: 2 gündür ateş, sezaryen yarasında ağrı ve akıntı. Hasta 7 gün önce sezaryen ile doğum yapmış.\n\nFizik muayene: Ateş 39,1 °C, nabız 112/dk, TA 110/70 mmHg. Pfannenstiel kesisinin sol yarısında 6 cm'lik alanda kızarıklık, ısı artışı ve endurasyon mevcut. Yaradan pürülan akıntı geliyor.\n\nTetkik: Lökosit 17.900/µL, CRP 210 mg/L. Yara akıntısından kültür alındı. Yüzeyel doku ultrasonunda cilt altında 4 x 2 cm koleksiyon izlendi.\n\nDeğerlendirme: Cerrahi alan enfeksiyonu, cilt altı apse.\n\nPlan: Kadın Doğum konsültasyonu 20:55'te istendi. Ampirik olarak sefazolin 2 g IV başlandı. Hasta 22:10'da Kadın Doğum Servisine yatırıldı.\n\nAcil tıp uzmanı: Dr. Selin Koç\n",
+   "doc_id": "C05-D04",
+   "case_id": "C05",
+   "doc_type": "acil_muayene_notu"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ\nMİKROBİYOLOJİ LABORATUVARI\nKÜLTÜR VE ANTİBİYOGRAM RAPORU\n\nHasta: Elif Kaya, 29 yaş\nNumune türü: Yara akıntısı (sezaryen kesi yeri)\nNumune alım tarihi: 09.09.2025\nSonuç tarihi: 12.09.2025\n\nÜreyen mikroorganizma: Staphylococcus aureus (bol üreme)\nMetisilin direnci: Pozitif (MRSA)\n\nAntibiyogram:\nSefazolin: Dirençli\nKlindamisin: Dirençli\nTrimetoprim-sulfametoksazol: Duyarlı\nVankomisin: Duyarlı (MİK 1 µg/mL)\nLinezolid: Duyarlı\n\nNot: Sonuç 12.09.2025 tarihinde saat 11:20'de Kadın Doğum Servisi sorumlu hekimine ve Enfeksiyon Kontrol Komitesine bildirilmiştir.\n\nMikrobiyoloji uzmanı: Uzm. Dr. Deniz Akın\n",
+   "doc_id": "C05-D05",
+   "case_id": "C05",
+   "doc_type": "kultur_sonuc_raporu"
+  }
+ },
+ {
+  "data": {
+   "text": "KUZEYKENT DEVLET HASTANESİ\nKADIN HASTALIKLARI VE DOĞUM SERVİSİ\nEPİKRİZ\n\nHasta: Elif Kaya, 29 yaş\nYatış tarihi: 09.09.2025\nTaburcu tarihi: 16.09.2025\n\nTanı: Sezaryen sonrası cerrahi alan enfeksiyonu (MRSA), cilt altı apse.\n\nÖykü: Hasta 02.09.2025 tarihinde fetal distres endikasyonuyla sezaryen olmuş ve 04.09.2025 tarihinde taburcu edilmiştir. Ateş ve yara akıntısı ile 09.09.2025 tarihinde Acil Servise başvurmuştur.\n\nYapılan işlemler: 10.09.2025 tarihinde saat 09:30'da lokal anestezi altında yara yeri açılarak apse drenajı ve debridman yapıldı. Yara açık bırakılarak günlük pansumanla izlendi.\n\nSeyir: Ampirik sefazolin tedavisi, kültürde MRSA üremesi üzerine 12.09.2025 tarihinde vankomisin 1 g IV 12 saatte bir olarak değiştirildi. 14.09.2025 tarihinden itibaren ateşi olmadı. CRP 38 mg/L'ye geriledi. Hastaya vankomisin tedavisi süresince emzirmeye ara vermesi önerildi.\n\nTaburcu önerileri: Trimetoprim-sulfametoksazol 800/160 mg oral günde 2 kez 7 gün. Günlük yara pansumanı için aile sağlığı merkezine başvurması. 1 hafta sonra Kadın Doğum polikliniği kontrolü.\n\nKadın hastalıkları ve doğum uzmanı: Op. Dr. Gamze Aktaş\n",
+   "doc_id": "C05-D06",
+   "case_id": "C05",
+   "doc_type": "epikriz"
+  }
+ }
+]

@@ -67,3 +67,20 @@ On Colab or Kaggle, open `notebooks/00_gpu_check.ipynb` first to confirm a GPU i
 ## Annotation guideline
 
 The guideline (Turkish) is maintained as a shared document; a link is in `docs/annotation_guideline.md`.
+
+## Annotation with Label Studio
+
+```bash
+python3.10 -m venv .venv-labelstudio
+.venv-labelstudio/bin/pip install label-studio "sentry-sdk<3"
+.venv-labelstudio/bin/label-studio start --port 8080
+python scripts/labelstudio_import.py          # writes labelstudio/tasks.json
+```
+
+Create a project, paste `labelstudio/labeling_config.xml` under Settings → Labeling Interface,
+and import `labelstudio/tasks.json`. After annotating, export as JSON and run:
+
+```bash
+python scripts/labelstudio_export.py export.json --out data/annotated
+python scripts/agreement.py data/annotated/annotator_1.conll data/annotated/annotator_2.conll
+```
