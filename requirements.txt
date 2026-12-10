@@ -1,0 +1,18 @@
+# Project I: data tools and NER baselines
+sklearn-crfsuite>=0.5
+seqeval>=1.2
+scikit-learn>=1.4
+numpy>=1.26
+pandas>=2.1
+
+# Neural models (BiLSTM-CRF, BERTurk); install the CUDA build on Colab/Kaggle
+torch>=2.2
+transformers>=4.44
+datasets>=2.20
+
+# Project II: QLoRA summarization and evaluation
+peft>=0.12
+accelerate>=0.33
+bitsandbytes>=0.43
+rouge-score>=0.1.2
+bert-score>=0.3.13

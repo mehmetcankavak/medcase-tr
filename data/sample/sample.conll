@@ -1,0 +1,94 @@
+# doc_id = D001
+# case_id = C01
+Hasta	B-KİŞİ_ROLÜ
+12.03.2025	B-TARİH
+tarihinde	O
+saat	O
+23:40'ta	B-SAAT
+Acil	B-BİRİM
+Servise	I-BİRİM
+karın	B-TANI
+ağrısı	I-TANI
+şikâyetiyle	O
+başvurdu	O
+.	O
+
+Nöbetçi	B-KİŞİ_ROLÜ
+hekim	I-KİŞİ_ROLÜ
+tarafından	O
+muayene	B-İŞLEM
+edildi	O
+,	O
+parasetamol	B-İLAÇ
+1	I-İLAÇ
+g	I-İLAÇ
+IV	I-İLAÇ
+verildi	O
+.	O
+
+# doc_id = D002
+# case_id = C01
+Ertesi	B-TARİH
+gün	I-TARİH
+09:15'te	B-SAAT
+çekilen	O
+BT'de	B-İŞLEM
+perforasyon	B-TANI
+saptandı	O
+.	O
+
+Hasta	B-KİŞİ_ROLÜ
+Genel	B-BİRİM
+Cerrahi	I-BİRİM
+Servisine	I-BİRİM
+sevk	B-İŞLEM
+edildi	O
+.	O
+
+# doc_id = D003
+# case_id = C02
+05.06.2025	B-TARİH
+günü	O
+sorumlu	B-KİŞİ_ROLÜ
+hemşire	I-KİŞİ_ROLÜ
+hastada	O
+ateş	B-TANI
+tespit	O
+etti	O
+.	O
+
+Seftriakson	B-İLAÇ
+1	I-İLAÇ
+g	I-İLAÇ
+başlandı	O
+.	O
+
+# doc_id = D004
+# case_id = C03
+Hasta	B-KİŞİ_ROLÜ
+yakını	I-KİŞİ_ROLÜ
+20.09.2025	B-TARİH
+tarihinde	O
+Başhekimliğe	B-BİRİM
+şikâyette	O
+bulundu	O
+.	O
+
+# doc_id = D005
+# case_id = C04
+Bilirkişi	B-KİŞİ_ROLÜ
+raporunda	O
+apendektomi	B-İŞLEM
+gecikmesi	O
+değerlendirildi	O
+.	O
+
+# doc_id = D006
+# case_id = C05
+Saat	O
+14:30'da	B-SAAT
+KBB	B-İŞLEM
+konsültasyonu	I-İŞLEM
+istendi	O
+.	O
+
