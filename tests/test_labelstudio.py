@@ -51,3 +51,16 @@ class TestSpans(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestPreannotate(unittest.TestCase):
+    def test_guideline_examples(self):
+        from medcase.preannotate import preannotate
+        text = ("BAŞLIK\n\nHasta 12.03.2025 tarihinde saat 23:40'ta Acil Servise karın ağrısı ile başvurdu. "
+                "Nöbetçi hekim seftriakson 2 g IV verdi, BT'de perforasyon görüldü, hastaneye yatırıldı. "
+                "Ateş 37,4 °C. Genel Cerrahi konsültasyonu istendi.")
+        got = [(text[s:e], lab) for s, e, lab in preannotate(text)]
+        self.assertEqual(got, [
+            ("Hasta", "KİŞİ_ROLÜ"), ("12.03.2025", "TARİH"), ("23:40'ta", "SAAT"), ("Acil Servise", "BİRİM"),
+            ("karın ağrısı", "TANI"), ("Nöbetçi hekim", "KİŞİ_ROLÜ"), ("seftriakson 2 g IV", "İLAÇ"),
+            ("BT'de", "İŞLEM"), ("perforasyon", "TANI"), ("Genel Cerrahi konsültasyonu", "İŞLEM")])

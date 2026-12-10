@@ -1,0 +1,10352 @@
+{
+ "C01-D01": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 56,
+    "end": 69,
+    "text": "acil serviste",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 85,
+    "end": 92,
+    "text": "taburcu",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 136,
+    "end": 146,
+    "text": "14.01.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 162,
+    "end": 170,
+    "text": "22:10'da",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 180,
+    "end": 192,
+    "text": "karın ağrısı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 218,
+    "end": 232,
+    "text": "Acil Servisine",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 247,
+    "end": 254,
+    "text": "Muayene",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 260,
+    "end": 273,
+    "text": "nöbetçi hekim",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 287,
+    "end": 293,
+    "text": "tetkik",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 335,
+    "end": 348,
+    "text": "mide üşütmesi",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 407,
+    "end": 417,
+    "text": "Ertesi gün",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 418,
+    "end": 431,
+    "text": "öğleden sonra",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 432,
+    "end": 440,
+    "text": "ağrıları",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 472,
+    "end": 484,
+    "text": "Acil Servise",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 508,
+    "end": 519,
+    "text": "tomografide",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 520,
+    "end": 531,
+    "text": "apandisitin",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 559,
+    "end": 569,
+    "text": "aynı akşam",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 570,
+    "end": 584,
+    "text": "acil ameliyata",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 608,
+    "end": 632,
+    "text": "Genel Cerrahi Servisinde",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r19",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 693,
+    "end": 704,
+    "text": "kan tahlili",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r20",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 710,
+    "end": 718,
+    "text": "ultrason",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r21",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 730,
+    "end": 741,
+    "text": "apandisitin",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r22",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 792,
+    "end": 797,
+    "text": "hekim",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r23",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 882,
+    "end": 892,
+    "text": "03.02.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r24",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 894,
+    "end": 906,
+    "text": "Hasta yakını",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C01-D02": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 53,
+    "end": 58,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 136,
+    "end": 146,
+    "text": "14.01.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 148,
+    "end": 153,
+    "text": "22:10",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 154,
+    "end": 159,
+    "text": "Triaj",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 211,
+    "end": 223,
+    "text": "karın ağrısı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 225,
+    "end": 232,
+    "text": "bulantı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 242,
+    "end": 247,
+    "text": "kusma",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 256,
+    "end": 260,
+    "text": "Ağrı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 307,
+    "end": 311,
+    "text": "Ateş",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 327,
+    "end": 332,
+    "text": "Akşam",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 405,
+    "end": 413,
+    "text": "alerjisi",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 420,
+    "end": 433,
+    "text": "Fizik muayene",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 522,
+    "end": 532,
+    "text": "hassasiyet",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 541,
+    "end": 547,
+    "text": "defans",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 551,
+    "end": 558,
+    "text": "rebound",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 617,
+    "end": 635,
+    "text": "akut gastroenterit",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 646,
+    "end": 668,
+    "text": "Metoklopramid 10 mg IV",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 672,
+    "end": 690,
+    "text": "parasetamol 1 g IV",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 700,
+    "end": 708,
+    "text": "23:05'te",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r19",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 709,
+    "end": 714,
+    "text": "hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r20",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 715,
+    "end": 724,
+    "text": "ağrısının",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r21",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 756,
+    "end": 761,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r22",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 762,
+    "end": 770,
+    "text": "23:15'te",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r23",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 782,
+    "end": 789,
+    "text": "taburcu",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r24",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 798,
+    "end": 805,
+    "text": "Ağrının",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r25",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 815,
+    "end": 819,
+    "text": "ateş",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r26",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 825,
+    "end": 830,
+    "text": "kusma",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r27",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 875,
+    "end": 888,
+    "text": "Nöbetçi hekim",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r28",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 905,
+    "end": 920,
+    "text": "pratisyen hekim",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C01-D03": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 53,
+    "end": 58,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 136,
+    "end": 146,
+    "text": "15.01.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 148,
+    "end": 153,
+    "text": "16:30",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 154,
+    "end": 159,
+    "text": "Triaj",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 219,
+    "end": 231,
+    "text": "karın ağrısı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 233,
+    "end": 237,
+    "text": "ateş",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 239,
+    "end": 244,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 286,
+    "end": 299,
+    "text": "gastroenterit",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 313,
+    "end": 320,
+    "text": "taburcu",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 331,
+    "end": 344,
+    "text": "Fizik muayene",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 441,
+    "end": 451,
+    "text": "hassasiyet",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 460,
+    "end": 466,
+    "text": "defans",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 470,
+    "end": 477,
+    "text": "rebound",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 487,
+    "end": 493,
+    "text": "Tetkik",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 495,
+    "end": 509,
+    "text": "Tam kan sayımı",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 511,
+    "end": 514,
+    "text": "CRP",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 518,
+    "end": 527,
+    "text": "biyokimya",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 556,
+    "end": 559,
+    "text": "CRP",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 575,
+    "end": 583,
+    "text": "17:20'de",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r19",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 584,
+    "end": 603,
+    "text": "kontrastlı batın BT",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r20",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 629,
+    "end": 631,
+    "text": "BT",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r21",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 642,
+    "end": 659,
+    "text": "perfore apandisit",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r22",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 663,
+    "end": 678,
+    "text": "lokal peritonit",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r23",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 696,
+    "end": 704,
+    "text": "17:55'te",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r24",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 705,
+    "end": 732,
+    "text": "Genel Cerrahi konsültasyonu",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r25",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 742,
+    "end": 760,
+    "text": "Seftriakson 2 g IV",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r26",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 764,
+    "end": 786,
+    "text": "metronidazol 500 mg IV",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r27",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 797,
+    "end": 802,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r28",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 824,
+    "end": 833,
+    "text": "ameliyata",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r29",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 847,
+    "end": 862,
+    "text": "Acil tıp uzmanı",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C01-D04": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 75,
+    "end": 80,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 120,
+    "end": 131,
+    "text": "Acil Servis",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 132,
+    "end": 138,
+    "text": "Tetkik",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 140,
+    "end": 163,
+    "text": "Kontrastlı tüm batın BT",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 187,
+    "end": 197,
+    "text": "15.01.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 199,
+    "end": 204,
+    "text": "17:20",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 228,
+    "end": 238,
+    "text": "15.01.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 240,
+    "end": 245,
+    "text": "17:48",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 375,
+    "end": 386,
+    "text": "apendikolit",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 447,
+    "end": 459,
+    "text": "serbest sıvı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 515,
+    "end": 531,
+    "text": "sıvı koleksiyonu",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 539,
+    "end": 543,
+    "text": "apse",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 605,
+    "end": 627,
+    "text": "Perfore akut apandisit",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 629,
+    "end": 644,
+    "text": "lokal peritonit",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 648,
+    "end": 665,
+    "text": "erken pelvik apse",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 688,
+    "end": 704,
+    "text": "Radyoloji uzmanı",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C01-D05": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 70,
+    "end": 75,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 103,
+    "end": 113,
+    "text": "15.01.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 115,
+    "end": 120,
+    "text": "22:30",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 122,
+    "end": 127,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 128,
+    "end": 143,
+    "text": "ameliyathaneden",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 200,
+    "end": 208,
+    "text": "pansuman",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 316,
+    "end": 326,
+    "text": "16.01.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 328,
+    "end": 333,
+    "text": "02:00",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 335,
+    "end": 340,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 341,
+    "end": 345,
+    "text": "ağrı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 365,
+    "end": 370,
+    "text": "Hekim",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 381,
+    "end": 398,
+    "text": "tramadol 50 mg IV",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 408,
+    "end": 416,
+    "text": "02:45'te",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 443,
+    "end": 453,
+    "text": "16.01.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 455,
+    "end": 460,
+    "text": "08:00",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 476,
+    "end": 487,
+    "text": "Seftriakson",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 491,
+    "end": 503,
+    "text": "metronidazol",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 531,
+    "end": 536,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 582,
+    "end": 592,
+    "text": "16.01.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r19",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 594,
+    "end": 599,
+    "text": "14:00",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r20",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 623,
+    "end": 628,
+    "text": "hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r21",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 677,
+    "end": 692,
+    "text": "Sorumlu hemşire",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C01-D06": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 58,
+    "end": 63,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 91,
+    "end": 96,
+    "text": "Yatış",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 105,
+    "end": 115,
+    "text": "15.01.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 116,
+    "end": 123,
+    "text": "Taburcu",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 132,
+    "end": 142,
+    "text": "21.01.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 144,
+    "end": 149,
+    "text": "Yatış",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 158,
+    "end": 180,
+    "text": "Perfore akut apandisit",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 182,
+    "end": 197,
+    "text": "lokal peritonit",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 206,
+    "end": 211,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 212,
+    "end": 222,
+    "text": "14.01.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 233,
+    "end": 245,
+    "text": "karın ağrısı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 250,
+    "end": 262,
+    "text": "Acil Servise",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 274,
+    "end": 292,
+    "text": "akut gastroenterit",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 335,
+    "end": 342,
+    "text": "taburcu",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 352,
+    "end": 362,
+    "text": "Ertesi gün",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 420,
+    "end": 425,
+    "text": "BT'de",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 426,
+    "end": 443,
+    "text": "perfore apandisit",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 477,
+    "end": 487,
+    "text": "15.01.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 503,
+    "end": 511,
+    "text": "19:45'te",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r19",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 512,
+    "end": 526,
+    "text": "genel anestezi",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r20",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 535,
+    "end": 545,
+    "text": "laparotomi",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r21",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 547,
+    "end": 558,
+    "text": "apendektomi",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r22",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 562,
+    "end": 574,
+    "text": "batın lavajı",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r23",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 621,
+    "end": 629,
+    "text": "Ameliyat",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r24",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 630,
+    "end": 638,
+    "text": "20:55'te",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r25",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 678,
+    "end": 689,
+    "text": "seftriakson",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r26",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 693,
+    "end": 705,
+    "text": "metronidazol",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r27",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 753,
+    "end": 758,
+    "text": "ateşi",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r28",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 766,
+    "end": 776,
+    "text": "19.01.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r29",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 845,
+    "end": 853,
+    "text": "Patoloji",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r30",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 855,
+    "end": 890,
+    "text": "Akut flegmonöz ve perfore apandisit",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r31",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 893,
+    "end": 900,
+    "text": "Taburcu",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r32",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 912,
+    "end": 938,
+    "text": "Amoksisilin-klavulanat 1 g",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r33",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 971,
+    "end": 998,
+    "text": "Genel Cerrahi polikliniğine",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r34",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 1009,
+    "end": 1029,
+    "text": "Genel Cerrahi uzmanı",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C02-D01": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 49,
+    "end": 56,
+    "text": "Alerjim",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 78,
+    "end": 87,
+    "text": "penisilin",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 129,
+    "end": 139,
+    "text": "03.03.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 150,
+    "end": 157,
+    "text": "zatürre",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 181,
+    "end": 199,
+    "text": "Dahiliye Servisine",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 212,
+    "end": 225,
+    "text": "Acil Serviste",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 237,
+    "end": 246,
+    "text": "yatışımda",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 247,
+    "end": 264,
+    "text": "penisilin alerjim",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 327,
+    "end": 337,
+    "text": "05.03.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 338,
+    "end": 344,
+    "text": "sabahı",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 473,
+    "end": 483,
+    "text": "kızarıklık",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 512,
+    "end": 525,
+    "text": "yoğun bakımda",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 564,
+    "end": 573,
+    "text": "penisilin",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 660,
+    "end": 665,
+    "text": "hekim",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 675,
+    "end": 692,
+    "text": "uygulayan hemşire",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 739,
+    "end": 749,
+    "text": "18.03.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 751,
+    "end": 756,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C02-D02": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 53,
+    "end": 58,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 139,
+    "end": 149,
+    "text": "03.03.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 151,
+    "end": 156,
+    "text": "10:40",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 157,
+    "end": 162,
+    "text": "Triaj",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 193,
+    "end": 197,
+    "text": "ateş",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 199,
+    "end": 206,
+    "text": "öksürük",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 208,
+    "end": 214,
+    "text": "balgam",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 218,
+    "end": 231,
+    "text": "nefes darlığı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 244,
+    "end": 267,
+    "text": "Tip 2 diabetes mellitus",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 269,
+    "end": 286,
+    "text": "metformin 1000 mg",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 311,
+    "end": 317,
+    "text": "ALERJİ",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 319,
+    "end": 328,
+    "text": "PENİSİLİN",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 330,
+    "end": 335,
+    "text": "hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 336,
+    "end": 340,
+    "text": "2019",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 349,
+    "end": 360,
+    "text": "amoksisilin",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 376,
+    "end": 383,
+    "text": "döküntü",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 387,
+    "end": 400,
+    "text": "nefes darlığı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 415,
+    "end": 428,
+    "text": "Fizik muayene",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 525,
+    "end": 531,
+    "text": "raller",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r19",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 541,
+    "end": 547,
+    "text": "Tetkik",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r20",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 549,
+    "end": 567,
+    "text": "Akciğer grafisinde",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r21",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 582,
+    "end": 595,
+    "text": "konsolidasyon",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r22",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 616,
+    "end": 619,
+    "text": "CRP",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r23",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 646,
+    "end": 668,
+    "text": "Toplum kökenli pnömoni",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r24",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 677,
+    "end": 695,
+    "text": "Penisilin alerjisi",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r25",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 741,
+    "end": 764,
+    "text": "Levofloksasin 750 mg IV",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r26",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 813,
+    "end": 818,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r27",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 819,
+    "end": 827,
+    "text": "13:20'de",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r28",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 828,
+    "end": 846,
+    "text": "Dahiliye Servisine",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r29",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 858,
+    "end": 864,
+    "text": "Alerji",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r30",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 873,
+    "end": 878,
+    "text": "yatış",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r31",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 890,
+    "end": 895,
+    "text": "hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r32",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 918,
+    "end": 933,
+    "text": "Acil tıp uzmanı",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C02-D03": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 65,
+    "end": 70,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 99,
+    "end": 105,
+    "text": "Alerji",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 107,
+    "end": 116,
+    "text": "Penisilin",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 144,
+    "end": 154,
+    "text": "05.03.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 156,
+    "end": 161,
+    "text": "07:40",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 163,
+    "end": 168,
+    "text": "Sabah",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 169,
+    "end": 178,
+    "text": "vizitinde",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 232,
+    "end": 258,
+    "text": "ampisilin-sulbaktam 3 g IV",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 275,
+    "end": 285,
+    "text": "05.03.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 287,
+    "end": 292,
+    "text": "08:00",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 294,
+    "end": 317,
+    "text": "Ampisilin-sulbaktam 3 g",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 380,
+    "end": 390,
+    "text": "05.03.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 392,
+    "end": 397,
+    "text": "08:12",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 399,
+    "end": 404,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 405,
+    "end": 418,
+    "text": "nefes darlığı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 422,
+    "end": 429,
+    "text": "kaşıntı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 463,
+    "end": 470,
+    "text": "ürtiker",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 483,
+    "end": 487,
+    "text": "ödem",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 564,
+    "end": 579,
+    "text": "servis hekimine",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r19",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 596,
+    "end": 606,
+    "text": "05.03.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r20",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 608,
+    "end": 613,
+    "text": "08:15",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r21",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 615,
+    "end": 620,
+    "text": "Hekim",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r22",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 631,
+    "end": 650,
+    "text": "adrenalin 0,5 mg IM",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r23",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 652,
+    "end": 677,
+    "text": "metilprednizolon 40 mg IV",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r24",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 681,
+    "end": 701,
+    "text": "feniramin 45,5 mg IV",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r25",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 750,
+    "end": 760,
+    "text": "05.03.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r26",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 762,
+    "end": 767,
+    "text": "08:40",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r27",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 795,
+    "end": 800,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r28",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 801,
+    "end": 809,
+    "text": "09:10'da",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r29",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 810,
+    "end": 838,
+    "text": "Dahili Yoğun Bakım Ünitesine",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r30",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 852,
+    "end": 867,
+    "text": "Sorumlu hemşire",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r31",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 879,
+    "end": 896,
+    "text": "Uygulayan hemşire",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C02-D04": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 41,
+    "end": 67,
+    "text": "Dahiliye Servisi hemşiresi",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 82,
+    "end": 92,
+    "text": "27.03.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 93,
+    "end": 101,
+    "text": "Muhakkik",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 132,
+    "end": 142,
+    "text": "05.03.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 174,
+    "end": 181,
+    "text": "hastaya",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 182,
+    "end": 201,
+    "text": "ampisilin-sulbaktam",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 236,
+    "end": 241,
+    "text": "sabah",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 258,
+    "end": 263,
+    "text": "hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 277,
+    "end": 284,
+    "text": "hemşire",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 302,
+    "end": 315,
+    "text": "Servis hekimi",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 337,
+    "end": 345,
+    "text": "07:35'te",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 361,
+    "end": 369,
+    "text": "07:40'ta",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 512,
+    "end": 518,
+    "text": "alerji",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 543,
+    "end": 551,
+    "text": "Hastanın",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 552,
+    "end": 558,
+    "text": "alerji",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 599,
+    "end": 607,
+    "text": "Hastanın",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 685,
+    "end": 691,
+    "text": "alerji",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 715,
+    "end": 726,
+    "text": "Ampisilinin",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 727,
+    "end": 736,
+    "text": "penisilin",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r19",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 776,
+    "end": 781,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r20",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 832,
+    "end": 838,
+    "text": "hekime",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r21",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 1031,
+    "end": 1039,
+    "text": "Muhakkik",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C02-D05": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 45,
+    "end": 68,
+    "text": "Dahiliye asistan hekimi",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 83,
+    "end": 93,
+    "text": "27.03.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 94,
+    "end": 102,
+    "text": "Muhakkik",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 133,
+    "end": 143,
+    "text": "05.03.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 154,
+    "end": 162,
+    "text": "hastanın",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 215,
+    "end": 225,
+    "text": "04.03.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 256,
+    "end": 263,
+    "text": "CRP'nin",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 292,
+    "end": 298,
+    "text": "ateşin",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 322,
+    "end": 327,
+    "text": "Sabah",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 328,
+    "end": 337,
+    "text": "vizitinde",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 338,
+    "end": 359,
+    "text": "sorumlu uzman hekimle",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 427,
+    "end": 435,
+    "text": "07:35'te",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 459,
+    "end": 467,
+    "text": "Hastanın",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 468,
+    "end": 486,
+    "text": "penisilin alerjisi",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 522,
+    "end": 529,
+    "text": "Hastayı",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 578,
+    "end": 584,
+    "text": "alerji",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 608,
+    "end": 616,
+    "text": "Hastanın",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 635,
+    "end": 642,
+    "text": "muayene",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 652,
+    "end": 657,
+    "text": "sabah",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r19",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 741,
+    "end": 749,
+    "text": "08:13'te",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r20",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 750,
+    "end": 757,
+    "text": "hemşire",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r21",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 781,
+    "end": 788,
+    "text": "Hastaya",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r22",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 789,
+    "end": 799,
+    "text": "anafilaksi",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r23",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 824,
+    "end": 849,
+    "text": "yoğun bakım konsültasyonu",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r24",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 888,
+    "end": 896,
+    "text": "Muhakkik",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C02-D06": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 53,
+    "end": 58,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 89,
+    "end": 94,
+    "text": "Yatış",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 103,
+    "end": 113,
+    "text": "03.03.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 114,
+    "end": 121,
+    "text": "Taburcu",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 130,
+    "end": 140,
+    "text": "11.03.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 141,
+    "end": 147,
+    "text": "Alerji",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 149,
+    "end": 158,
+    "text": "Penisilin",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 169,
+    "end": 191,
+    "text": "Toplum kökenli pnömoni",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 193,
+    "end": 215,
+    "text": "ilaca bağlı anafilaksi",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 217,
+    "end": 240,
+    "text": "tip 2 diabetes mellitus",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 250,
+    "end": 255,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 256,
+    "end": 270,
+    "text": "Acil Servisten",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 271,
+    "end": 284,
+    "text": "levofloksasin",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 321,
+    "end": 331,
+    "text": "05.03.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 349,
+    "end": 368,
+    "text": "ampisilin-sulbaktam",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 408,
+    "end": 418,
+    "text": "anafilaksi",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 428,
+    "end": 437,
+    "text": "adrenalin",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 486,
+    "end": 514,
+    "text": "Dahili Yoğun Bakım Ünitesine",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 527,
+    "end": 540,
+    "text": "Yoğun bakımda",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r19",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 555,
+    "end": 563,
+    "text": "hastanın",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r20",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 588,
+    "end": 598,
+    "text": "07.03.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r21",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 652,
+    "end": 676,
+    "text": "moksifloksasin 400 mg IV",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r22",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 696,
+    "end": 706,
+    "text": "09.03.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r23",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 715,
+    "end": 733,
+    "text": "akciğer grafisinde",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r24",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 734,
+    "end": 749,
+    "text": "konsolidasyonda",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r25",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 768,
+    "end": 771,
+    "text": "CRP",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r26",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 791,
+    "end": 798,
+    "text": "Taburcu",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r27",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 810,
+    "end": 836,
+    "text": "Moksifloksasin 400 mg oral",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r28",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 856,
+    "end": 865,
+    "text": "Penisilin",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r29",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 925,
+    "end": 932,
+    "text": "hastaya",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r30",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 970,
+    "end": 990,
+    "text": "Dahiliye polikliniği",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r31",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 1002,
+    "end": 1017,
+    "text": "Dahiliye uzmanı",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C03-D01": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 131,
+    "end": 141,
+    "text": "09.04.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 152,
+    "end": 156,
+    "text": "inme",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 167,
+    "end": 185,
+    "text": "Nöroloji Servisine",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 276,
+    "end": 289,
+    "text": "hemşirelerine",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 361,
+    "end": 371,
+    "text": "12.04.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 372,
+    "end": 378,
+    "text": "gecesi",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 379,
+    "end": 388,
+    "text": "refakatçi",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 414,
+    "end": 419,
+    "text": "Sabah",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 439,
+    "end": 443,
+    "text": "gece",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 585,
+    "end": 595,
+    "text": "14.04.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 612,
+    "end": 621,
+    "text": "ameliyatı",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 646,
+    "end": 654,
+    "text": "ameliyat",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 680,
+    "end": 684,
+    "text": "Gece",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 783,
+    "end": 793,
+    "text": "25.04.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 795,
+    "end": 807,
+    "text": "Hasta yakını",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C03-D02": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 81,
+    "end": 91,
+    "text": "12.04.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 103,
+    "end": 108,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 130,
+    "end": 146,
+    "text": "Nöroloji Servisi",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 189,
+    "end": 199,
+    "text": "12.04.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 210,
+    "end": 215,
+    "text": "02:15",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 245,
+    "end": 250,
+    "text": "02:40",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 252,
+    "end": 257,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 337,
+    "end": 347,
+    "text": "09.04.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 392,
+    "end": 396,
+    "text": "Gece",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 413,
+    "end": 418,
+    "text": "hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 454,
+    "end": 462,
+    "text": "Hastanın",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 514,
+    "end": 519,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 535,
+    "end": 539,
+    "text": "ağrı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 591,
+    "end": 596,
+    "text": "yatış",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 630,
+    "end": 635,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 673,
+    "end": 687,
+    "text": "Nöbetçi hekime",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 688,
+    "end": 696,
+    "text": "02:45'te",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 795,
+    "end": 803,
+    "text": "01:30'da",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 804,
+    "end": 812,
+    "text": "hastanın",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r19",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 904,
+    "end": 911,
+    "text": "Hemşire",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C03-D03": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 65,
+    "end": 70,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 110,
+    "end": 142,
+    "text": "Sağ orta serebral arter infarktı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 144,
+    "end": 158,
+    "text": "sol hemiparezi",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 180,
+    "end": 190,
+    "text": "11.04.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 192,
+    "end": 197,
+    "text": "22:00",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 199,
+    "end": 207,
+    "text": "Hastanın",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 222,
+    "end": 232,
+    "text": "konfüzyonu",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 331,
+    "end": 341,
+    "text": "12.04.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 343,
+    "end": 348,
+    "text": "01:30",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 350,
+    "end": 358,
+    "text": "Hastanın",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 398,
+    "end": 408,
+    "text": "12.04.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 410,
+    "end": 415,
+    "text": "02:40",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 417,
+    "end": 422,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 470,
+    "end": 484,
+    "text": "nöbetçi hekime",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 501,
+    "end": 511,
+    "text": "12.04.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 513,
+    "end": 518,
+    "text": "03:10",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 520,
+    "end": 533,
+    "text": "Nöbetçi hekim",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 534,
+    "end": 541,
+    "text": "muayene",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 552,
+    "end": 565,
+    "text": "kalça grafisi",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r19",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 569,
+    "end": 579,
+    "text": "kranial BT",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r20",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 589,
+    "end": 607,
+    "text": "Parasetamol 1 g IV",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r21",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 618,
+    "end": 628,
+    "text": "12.04.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r22",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 630,
+    "end": 635,
+    "text": "06:00",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r23",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 637,
+    "end": 642,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r24",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 643,
+    "end": 647,
+    "text": "ağrı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r25",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 680,
+    "end": 692,
+    "text": "dış rotasyon",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r26",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 696,
+    "end": 703,
+    "text": "kısalık",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r27",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 714,
+    "end": 736,
+    "text": "Ortopedi konsültasyonu",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r28",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 747,
+    "end": 769,
+    "text": "Gece nöbetçi hemşiresi",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C03-D04": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 64,
+    "end": 69,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 112,
+    "end": 128,
+    "text": "Nöroloji Servisi",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 129,
+    "end": 135,
+    "text": "Tetkik",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 153,
+    "end": 163,
+    "text": "12.04.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 165,
+    "end": 170,
+    "text": "03:35",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 175,
+    "end": 197,
+    "text": "Kontrastsız kranial BT",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 235,
+    "end": 245,
+    "text": "09.04.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 254,
+    "end": 262,
+    "text": "tetkikte",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 274,
+    "end": 289,
+    "text": "subakut infarkt",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 312,
+    "end": 318,
+    "text": "kanama",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 320,
+    "end": 329,
+    "text": "kontüzyon",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 335,
+    "end": 350,
+    "text": "kafatası kırığı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 370,
+    "end": 397,
+    "text": "Pelvis ve sağ kalça grafisi",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 427,
+    "end": 440,
+    "text": "deplase kırık",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 500,
+    "end": 509,
+    "text": "osteopeni",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 529,
+    "end": 551,
+    "text": "Sağ femur boyun kırığı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 553,
+    "end": 566,
+    "text": "Kranial BT'de",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 582,
+    "end": 590,
+    "text": "patoloji",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 608,
+    "end": 624,
+    "text": "Radyoloji uzmanı",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C03-D05": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 79,
+    "end": 92,
+    "text": "Konsültasyonu",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 108,
+    "end": 124,
+    "text": "Nöroloji Servisi",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 125,
+    "end": 137,
+    "text": "Konsültasyon",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 161,
+    "end": 171,
+    "text": "12.04.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 173,
+    "end": 178,
+    "text": "06:10",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 210,
+    "end": 220,
+    "text": "12.04.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 222,
+    "end": 227,
+    "text": "09:30",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 229,
+    "end": 234,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 274,
+    "end": 278,
+    "text": "Gece",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 306,
+    "end": 314,
+    "text": "hastanın",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 330,
+    "end": 334,
+    "text": "ağrı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 336,
+    "end": 348,
+    "text": "dış rotasyon",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 352,
+    "end": 359,
+    "text": "kısalık",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 368,
+    "end": 375,
+    "text": "Grafide",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 395,
+    "end": 408,
+    "text": "deplase kırık",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 453,
+    "end": 460,
+    "text": "muayene",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 503,
+    "end": 518,
+    "text": "cilt traksiyonu",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 535,
+    "end": 563,
+    "text": "Enoksaparin 4000 IU subkütan",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 591,
+    "end": 631,
+    "text": "Anestezi ve Kardiyoloji konsültasyonları",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r19",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 640,
+    "end": 662,
+    "text": "parsiyel kalça protezi",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r20",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 681,
+    "end": 691,
+    "text": "14.04.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r21",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 700,
+    "end": 705,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r22",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 706,
+    "end": 724,
+    "text": "Ortopedi Servisine",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r23",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 742,
+    "end": 750,
+    "text": "10:20'de",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r24",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 751,
+    "end": 766,
+    "text": "spinal anestezi",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r25",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 779,
+    "end": 801,
+    "text": "parsiyel kalça protezi",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r26",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 803,
+    "end": 826,
+    "text": "bipolar hemiartroplasti",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r27",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 839,
+    "end": 847,
+    "text": "Ameliyat",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r28",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 848,
+    "end": 856,
+    "text": "11:45'te",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r29",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 877,
+    "end": 892,
+    "text": "Ortopedi uzmanı",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C03-D06": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 42,
+    "end": 81,
+    "text": "Nöroloji Servisi gece nöbetçi hemşiresi",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 96,
+    "end": 106,
+    "text": "06.05.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 107,
+    "end": 115,
+    "text": "Muhakkik",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 146,
+    "end": 156,
+    "text": "12.04.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 157,
+    "end": 163,
+    "text": "gecesi",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 164,
+    "end": 185,
+    "text": "Nöroloji Servisindeki",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 222,
+    "end": 228,
+    "text": "O gece",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 241,
+    "end": 246,
+    "text": "hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 264,
+    "end": 271,
+    "text": "hemşire",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 296,
+    "end": 317,
+    "text": "hasta bakım personeli",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 328,
+    "end": 332,
+    "text": "Gece",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 333,
+    "end": 341,
+    "text": "01:30'da",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 342,
+    "end": 363,
+    "text": "hasta bakım personeli",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 675,
+    "end": 680,
+    "text": "01:30",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 685,
+    "end": 690,
+    "text": "02:40",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 700,
+    "end": 707,
+    "text": "hastayı",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 771,
+    "end": 779,
+    "text": "hastanın",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 838,
+    "end": 848,
+    "text": "02:40'taki",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 899,
+    "end": 907,
+    "text": "Muhakkik",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C04-D01": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 57,
+    "end": 70,
+    "text": "acil serviste",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 121,
+    "end": 131,
+    "text": "07.06.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 132,
+    "end": 138,
+    "text": "gecesi",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 156,
+    "end": 168,
+    "text": "göğüs ağrısı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 186,
+    "end": 200,
+    "text": "Acil Servisine",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 230,
+    "end": 240,
+    "text": "kalp krizi",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 256,
+    "end": 265,
+    "text": "ağrısının",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 387,
+    "end": 394,
+    "text": "grafisi",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 396,
+    "end": 399,
+    "text": "EKG",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 444,
+    "end": 454,
+    "text": "kalp krizi",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 478,
+    "end": 486,
+    "text": "anjiyoya",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 495,
+    "end": 513,
+    "text": "Kardiyoloji hekimi",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 607,
+    "end": 620,
+    "text": "Acil Serviste",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 621,
+    "end": 631,
+    "text": "kalp krizi",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 649,
+    "end": 657,
+    "text": "hastanın",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 730,
+    "end": 740,
+    "text": "16.06.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 742,
+    "end": 754,
+    "text": "Hasta yakını",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C04-D02": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 62,
+    "end": 67,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 147,
+    "end": 157,
+    "text": "07.06.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 159,
+    "end": 164,
+    "text": "03:05",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 166,
+    "end": 171,
+    "text": "Triaj",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 173,
+    "end": 178,
+    "text": "03:08",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 190,
+    "end": 202,
+    "text": "göğüs ağrısı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 204,
+    "end": 216,
+    "text": "mide yanması",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 274,
+    "end": 279,
+    "text": "Triaj",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 303,
+    "end": 322,
+    "text": "Triaj sağlık memuru",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 336,
+    "end": 343,
+    "text": "Muayene",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 345,
+    "end": 350,
+    "text": "03:50",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 353,
+    "end": 358,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 409,
+    "end": 421,
+    "text": "göğüs ağrısı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 434,
+    "end": 441,
+    "text": "Terleme",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 463,
+    "end": 467,
+    "text": "2019",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 476,
+    "end": 499,
+    "text": "koroner arter hastalığı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 503,
+    "end": 508,
+    "text": "stent",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 521,
+    "end": 548,
+    "text": "Asetilsalisilik asit 100 mg",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 552,
+    "end": 570,
+    "text": "atorvastatin 40 mg",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r19",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 584,
+    "end": 587,
+    "text": "EKG",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r20",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 589,
+    "end": 594,
+    "text": "03:52",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r21",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 626,
+    "end": 639,
+    "text": "ST elevasyonu",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r22",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 657,
+    "end": 705,
+    "text": "Akut anterior ST elevasyonlu miyokard enfarktüsü",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r23",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 707,
+    "end": 712,
+    "text": "STEMI",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r24",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 724,
+    "end": 751,
+    "text": "Asetilsalisilik asit 300 mg",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r25",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 764,
+    "end": 787,
+    "text": "klopidogrel 600 mg oral",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r26",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 789,
+    "end": 807,
+    "text": "heparin 5000 IU IV",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r27",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 823,
+    "end": 831,
+    "text": "04:00'te",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r28",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 832,
+    "end": 858,
+    "text": "Kardiyoloji nöbetçi hekimi",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r29",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 877,
+    "end": 885,
+    "text": "Troponin",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r30",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 896,
+    "end": 922,
+    "text": "Acil Servis nöbetçi hekimi",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C04-D03": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 64,
+    "end": 69,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 118,
+    "end": 129,
+    "text": "Acil Servis",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 159,
+    "end": 169,
+    "text": "07.06.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 171,
+    "end": 176,
+    "text": "03:58",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 205,
+    "end": 215,
+    "text": "07.06.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 217,
+    "end": 222,
+    "text": "04:40",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 279,
+    "end": 304,
+    "text": "Yüksek duyarlı troponin I",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 342,
+    "end": 347,
+    "text": "CK-MB",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 390,
+    "end": 396,
+    "text": "Glukoz",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 442,
+    "end": 451,
+    "text": "Kreatinin",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 495,
+    "end": 503,
+    "text": "Potasyum",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 574,
+    "end": 582,
+    "text": "Troponin",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 590,
+    "end": 598,
+    "text": "04:42'de",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 599,
+    "end": 620,
+    "text": "Acil Servis hemşiresi",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 658,
+    "end": 679,
+    "text": "Laboratuvar sorumlusu",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C04-D04": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 66,
+    "end": 79,
+    "text": "Konsültasyonu",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 95,
+    "end": 106,
+    "text": "Acil Servis",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 133,
+    "end": 143,
+    "text": "07.06.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 145,
+    "end": 150,
+    "text": "04:00",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 172,
+    "end": 182,
+    "text": "07.06.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 184,
+    "end": 189,
+    "text": "05:10",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 191,
+    "end": 196,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 243,
+    "end": 266,
+    "text": "koroner arter hastalığı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 272,
+    "end": 279,
+    "text": "hastada",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 313,
+    "end": 325,
+    "text": "göğüs ağrısı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 334,
+    "end": 340,
+    "text": "EKG'de",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 366,
+    "end": 379,
+    "text": "ST elevasyonu",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 381,
+    "end": 391,
+    "text": "troponin I",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 404,
+    "end": 421,
+    "text": "Ekokardiyografide",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 439,
+    "end": 449,
+    "text": "hipokinezi",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 484,
+    "end": 503,
+    "text": "Akut anterior STEMI",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 512,
+    "end": 517,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 518,
+    "end": 549,
+    "text": "primer perkütan koroner girişim",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 555,
+    "end": 576,
+    "text": "Anjiyografi Ünitesine",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r19",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 590,
+    "end": 610,
+    "text": "Kateter laboratuvarı",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r20",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 617,
+    "end": 625,
+    "text": "04:15'te",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r21",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 647,
+    "end": 655,
+    "text": "05:50'de",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r22",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 673,
+    "end": 691,
+    "text": "Kardiyoloji uzmanı",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C04-D05": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 86,
+    "end": 91,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 128,
+    "end": 138,
+    "text": "07.06.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 162,
+    "end": 167,
+    "text": "06:30",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 189,
+    "end": 194,
+    "text": "06:52",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 214,
+    "end": 219,
+    "text": "07:25",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 299,
+    "end": 315,
+    "text": "total tıkanıklık",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 331,
+    "end": 335,
+    "text": "2019",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 370,
+    "end": 379,
+    "text": "stentinde",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 389,
+    "end": 395,
+    "text": "darlık",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 425,
+    "end": 429,
+    "text": "plak",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 463,
+    "end": 480,
+    "text": "balon dilatasyonu",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 516,
+    "end": 521,
+    "text": "stent",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 592,
+    "end": 623,
+    "text": "primer perkütan koroner girişim",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 625,
+    "end": 630,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 631,
+    "end": 660,
+    "text": "Koroner Yoğun Bakım Ünitesine",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 712,
+    "end": 730,
+    "text": "kardiyoloji uzmanı",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C04-D06": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 25,
+    "end": 51,
+    "text": "Kuzeykent Devlet Hastanesi",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 73,
+    "end": 78,
+    "text": "hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 92,
+    "end": 101,
+    "text": "Bilirkişi",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 126,
+    "end": 144,
+    "text": "kardiyoloji uzmanı",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 159,
+    "end": 169,
+    "text": "18.07.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 188,
+    "end": 198,
+    "text": "07.06.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 209,
+    "end": 221,
+    "text": "Acil Servise",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 231,
+    "end": 238,
+    "text": "hastaya",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 293,
+    "end": 298,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 299,
+    "end": 307,
+    "text": "03:05'te",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 319,
+    "end": 327,
+    "text": "03:08'de",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 345,
+    "end": 350,
+    "text": "triaj",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 363,
+    "end": 375,
+    "text": "Göğüs ağrısı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 389,
+    "end": 399,
+    "text": "hastalarda",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 404,
+    "end": 411,
+    "text": "EKG'nin",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 455,
+    "end": 462,
+    "text": "Hastada",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 467,
+    "end": 470,
+    "text": "EKG",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 471,
+    "end": 479,
+    "text": "03:52'de",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 529,
+    "end": 535,
+    "text": "EKG'de",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r19",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 536,
+    "end": 541,
+    "text": "STEMI",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r20",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 643,
+    "end": 663,
+    "text": "Kateter laboratuvarı",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r21",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 686,
+    "end": 694,
+    "text": "05:50'de",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r22",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 710,
+    "end": 718,
+    "text": "06:52'de",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r23",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 852,
+    "end": 857,
+    "text": "Triaj",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r24",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 869,
+    "end": 884,
+    "text": "göğüs ağrısının",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r25",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 886,
+    "end": 898,
+    "text": "mide yanması",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r26",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 923,
+    "end": 931,
+    "text": "hastanın",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r27",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 991,
+    "end": 995,
+    "text": "Gece",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r28",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 1008,
+    "end": 1028,
+    "text": "kateter laboratuvarı",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r29",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 1090,
+    "end": 1108,
+    "text": "miyokard hasarının",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r30",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 1169,
+    "end": 1178,
+    "text": "Bilirkişi",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C05-D01": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 49,
+    "end": 57,
+    "text": "Sezaryen",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 74,
+    "end": 90,
+    "text": "yara enfeksiyonu",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 107,
+    "end": 117,
+    "text": "02.09.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 141,
+    "end": 149,
+    "text": "sezaryen",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 168,
+    "end": 178,
+    "text": "04.09.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 189,
+    "end": 196,
+    "text": "taburcu",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 206,
+    "end": 213,
+    "text": "Taburcu",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 230,
+    "end": 240,
+    "text": "kızarıklık",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 300,
+    "end": 310,
+    "text": "09.09.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 321,
+    "end": 332,
+    "text": "yüksek ateş",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 345,
+    "end": 351,
+    "text": "akıntı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 368,
+    "end": 380,
+    "text": "Acil Servise",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 551,
+    "end": 559,
+    "text": "Ameliyat",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 728,
+    "end": 738,
+    "text": "24.09.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 740,
+    "end": 745,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C05-D02": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 78,
+    "end": 83,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 103,
+    "end": 111,
+    "text": "Ameliyat",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 120,
+    "end": 130,
+    "text": "02.09.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 131,
+    "end": 139,
+    "text": "Ameliyat",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 156,
+    "end": 168,
+    "text": "Doğum Salonu",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 179,
+    "end": 194,
+    "text": "Spinal anestezi",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 196,
+    "end": 204,
+    "text": "Ameliyat",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 222,
+    "end": 227,
+    "text": "14:20",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 249,
+    "end": 254,
+    "text": "14:31",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 255,
+    "end": 263,
+    "text": "Ameliyat",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 277,
+    "end": 282,
+    "text": "15:05",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 296,
+    "end": 309,
+    "text": "Fetal distres",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 311,
+    "end": 329,
+    "text": "kardiyotokografide",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 330,
+    "end": 349,
+    "text": "geç deselerasyonlar",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 381,
+    "end": 400,
+    "text": "Pfannenstiel kesisi",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 651,
+    "end": 667,
+    "text": "Sefazolin 2 g IV",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 669,
+    "end": 677,
+    "text": "16:15'te",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 678,
+    "end": 700,
+    "text": "Kadın Doğum Servisinde",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 745,
+    "end": 779,
+    "text": "Kadın hastalıkları ve doğum uzmanı",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C05-D03": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 68,
+    "end": 73,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 95,
+    "end": 105,
+    "text": "02.09.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 107,
+    "end": 112,
+    "text": "15:40",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 114,
+    "end": 119,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 120,
+    "end": 135,
+    "text": "ameliyathaneden",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 190,
+    "end": 198,
+    "text": "Pansuman",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 216,
+    "end": 226,
+    "text": "02.09.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 228,
+    "end": 233,
+    "text": "16:15",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 235,
+    "end": 240,
+    "text": "Hekim",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 251,
+    "end": 267,
+    "text": "sefazolin 2 g IV",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 280,
+    "end": 290,
+    "text": "03.09.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 292,
+    "end": 297,
+    "text": "09:00",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 313,
+    "end": 321,
+    "text": "Pansuman",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 355,
+    "end": 365,
+    "text": "kızarıklık",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 376,
+    "end": 382,
+    "text": "Hekime",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 399,
+    "end": 409,
+    "text": "04.09.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 411,
+    "end": 416,
+    "text": "10:00",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 450,
+    "end": 460,
+    "text": "kızarıklık",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 475,
+    "end": 481,
+    "text": "akıntı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r19",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 487,
+    "end": 492,
+    "text": "Hekim",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r20",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 493,
+    "end": 502,
+    "text": "vizitinde",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r21",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 520,
+    "end": 533,
+    "text": "taburculuğuna",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r22",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 550,
+    "end": 560,
+    "text": "04.09.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r23",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 562,
+    "end": 567,
+    "text": "12:30",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r24",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 569,
+    "end": 574,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r25",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 630,
+    "end": 637,
+    "text": "taburcu",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r26",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 647,
+    "end": 662,
+    "text": "Sorumlu hemşire",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C05-D04": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 53,
+    "end": 58,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 135,
+    "end": 145,
+    "text": "09.09.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 147,
+    "end": 152,
+    "text": "20:25",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 153,
+    "end": 158,
+    "text": "Triaj",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 189,
+    "end": 193,
+    "text": "ateş",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 195,
+    "end": 203,
+    "text": "sezaryen",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 214,
+    "end": 218,
+    "text": "ağrı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 222,
+    "end": 228,
+    "text": "akıntı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 230,
+    "end": 235,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 247,
+    "end": 255,
+    "text": "sezaryen",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 275,
+    "end": 288,
+    "text": "Fizik muayene",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 334,
+    "end": 356,
+    "text": "Pfannenstiel kesisinin",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 387,
+    "end": 397,
+    "text": "kızarıklık",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 399,
+    "end": 409,
+    "text": "ısı artışı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 413,
+    "end": 423,
+    "text": "endurasyon",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 440,
+    "end": 454,
+    "text": "pürülan akıntı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 465,
+    "end": 471,
+    "text": "Tetkik",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 492,
+    "end": 495,
+    "text": "CRP",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 511,
+    "end": 523,
+    "text": "akıntısından",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r19",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 524,
+    "end": 530,
+    "text": "kültür",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r20",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 539,
+    "end": 564,
+    "text": "Yüzeyel doku ultrasonunda",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r21",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 587,
+    "end": 597,
+    "text": "koleksiyon",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r22",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 623,
+    "end": 647,
+    "text": "Cerrahi alan enfeksiyonu",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r23",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 649,
+    "end": 663,
+    "text": "cilt altı apse",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r24",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 672,
+    "end": 697,
+    "text": "Kadın Doğum konsültasyonu",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r25",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 698,
+    "end": 706,
+    "text": "20:55'te",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r26",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 731,
+    "end": 747,
+    "text": "sefazolin 2 g IV",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r27",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 758,
+    "end": 763,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r28",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 764,
+    "end": 772,
+    "text": "22:10'da",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r29",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 773,
+    "end": 794,
+    "text": "Kadın Doğum Servisine",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r30",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 807,
+    "end": 822,
+    "text": "Acil tıp uzmanı",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C05-D05": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 85,
+    "end": 90,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 128,
+    "end": 136,
+    "text": "akıntısı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 138,
+    "end": 146,
+    "text": "sezaryen",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 178,
+    "end": 188,
+    "text": "09.09.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 203,
+    "end": 213,
+    "text": "12.09.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 238,
+    "end": 259,
+    "text": "Staphylococcus aureus",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 272,
+    "end": 289,
+    "text": "Metisilin direnci",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 300,
+    "end": 304,
+    "text": "MRSA",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 307,
+    "end": 319,
+    "text": "Antibiyogram",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 321,
+    "end": 330,
+    "text": "Sefazolin",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 341,
+    "end": 352,
+    "text": "Klindamisin",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 363,
+    "end": 390,
+    "text": "Trimetoprim-sulfametoksazol",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 400,
+    "end": 410,
+    "text": "Vankomisin",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 434,
+    "end": 443,
+    "text": "Linezolid",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 465,
+    "end": 475,
+    "text": "12.09.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 491,
+    "end": 499,
+    "text": "11:20'de",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 500,
+    "end": 519,
+    "text": "Kadın Doğum Servisi",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 520,
+    "end": 536,
+    "text": "sorumlu hekimine",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 540,
+    "end": 569,
+    "text": "Enfeksiyon Kontrol Komitesine",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r19",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 587,
+    "end": 607,
+    "text": "Mikrobiyoloji uzmanı",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ],
+ "C05-D06": [
+  {
+   "id": "r0",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 72,
+    "end": 77,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 97,
+    "end": 102,
+    "text": "Yatış",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r2",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 111,
+    "end": 121,
+    "text": "09.09.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r3",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 122,
+    "end": 129,
+    "text": "Taburcu",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r4",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 138,
+    "end": 148,
+    "text": "16.09.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r5",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 156,
+    "end": 197,
+    "text": "Sezaryen sonrası cerrahi alan enfeksiyonu",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r6",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 199,
+    "end": 203,
+    "text": "MRSA",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r7",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 206,
+    "end": 220,
+    "text": "cilt altı apse",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r8",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 229,
+    "end": 234,
+    "text": "Hasta",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r9",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 235,
+    "end": 245,
+    "text": "02.09.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 256,
+    "end": 269,
+    "text": "fetal distres",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r11",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 285,
+    "end": 293,
+    "text": "sezaryen",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 303,
+    "end": 313,
+    "text": "04.09.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 324,
+    "end": 331,
+    "text": "taburcu",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 344,
+    "end": 348,
+    "text": "Ateş",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r15",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 357,
+    "end": 365,
+    "text": "akıntısı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 370,
+    "end": 380,
+    "text": "09.09.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r17",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 391,
+    "end": 403,
+    "text": "Acil Servise",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 437,
+    "end": 447,
+    "text": "10.09.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r19",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 463,
+    "end": 471,
+    "text": "09:30'da",
+    "labels": [
+     "SAAT"
+    ]
+   }
+  },
+  {
+   "id": "r20",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 472,
+    "end": 486,
+    "text": "lokal anestezi",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r21",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 514,
+    "end": 526,
+    "text": "apse drenajı",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r22",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 530,
+    "end": 539,
+    "text": "debridman",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r23",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 578,
+    "end": 588,
+    "text": "pansumanla",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r24",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 614,
+    "end": 623,
+    "text": "sefazolin",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r25",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 634,
+    "end": 642,
+    "text": "kültürde",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r26",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 643,
+    "end": 647,
+    "text": "MRSA",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r27",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 664,
+    "end": 674,
+    "text": "12.09.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r28",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 685,
+    "end": 705,
+    "text": "vankomisin 1 g IV 12",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r29",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 738,
+    "end": 748,
+    "text": "14.09.2025",
+    "labels": [
+     "TARİH"
+    ]
+   }
+  },
+  {
+   "id": "r30",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 769,
+    "end": 774,
+    "text": "ateşi",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r31",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 783,
+    "end": 786,
+    "text": "CRP",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r32",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 808,
+    "end": 815,
+    "text": "Hastaya",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  },
+  {
+   "id": "r33",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 816,
+    "end": 826,
+    "text": "vankomisin",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r34",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 879,
+    "end": 886,
+    "text": "Taburcu",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r35",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 898,
+    "end": 941,
+    "text": "Trimetoprim-sulfametoksazol 800/160 mg oral",
+    "labels": [
+     "İLAÇ"
+    ]
+   }
+  },
+  {
+   "id": "r36",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 973,
+    "end": 982,
+    "text": "pansumanı",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r37",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 988,
+    "end": 1010,
+    "text": "aile sağlığı merkezine",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r38",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 1037,
+    "end": 1060,
+    "text": "Kadın Doğum polikliniği",
+    "labels": [
+     "BİRİM"
+    ]
+   }
+  },
+  {
+   "id": "r39",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 1072,
+    "end": 1106,
+    "text": "Kadın hastalıkları ve doğum uzmanı",
+    "labels": [
+     "KİŞİ_ROLÜ"
+    ]
+   }
+  }
+ ]
+}

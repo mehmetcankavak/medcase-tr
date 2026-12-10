@@ -78,7 +78,10 @@ python scripts/labelstudio_import.py          # writes labelstudio/tasks.json
 ```
 
 Run `bash scripts/labelstudio_setup.sh` once after signing up: it creates the project with the
-7-label config and imports the 30 documents. After annotating, export as JSON and run:
+7-label config and imports the 30 documents. Optionally run
+`bash scripts/labelstudio_preannotate.sh` to load rule-based pre-annotations
+(`src/medcase/preannotate.py`) that annotators review and correct. Keep pre-annotations
+off for the double-annotated agreement set. After annotating, export as JSON and run:
 
 ```bash
 python scripts/labelstudio_export.py export.json --out data/annotated
