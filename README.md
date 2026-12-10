@@ -77,8 +77,8 @@ python3.10 -m venv .venv-labelstudio
 python scripts/labelstudio_import.py          # writes labelstudio/tasks.json
 ```
 
-Create a project, paste `labelstudio/labeling_config.xml` under Settings → Labeling Interface,
-and import `labelstudio/tasks.json`. After annotating, export as JSON and run:
+Run `bash scripts/labelstudio_setup.sh` once after signing up: it creates the project with the
+7-label config and imports the 30 documents. After annotating, export as JSON and run:
 
 ```bash
 python scripts/labelstudio_export.py export.json --out data/annotated
