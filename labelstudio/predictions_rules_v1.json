@@ -1004,6 +1004,20 @@
    "to_name": "text",
    "type": "labels",
    "value": {
+    "start": 537,
+    "end": 544,
+    "text": "Lökosit",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
     "start": 556,
     "end": 559,
     "text": "CRP",
@@ -1013,7 +1027,7 @@
    }
   },
   {
-   "id": "r18",
+   "id": "r19",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -1027,7 +1041,7 @@
    }
   },
   {
-   "id": "r19",
+   "id": "r20",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -1041,7 +1055,7 @@
    }
   },
   {
-   "id": "r20",
+   "id": "r21",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -1055,7 +1069,7 @@
    }
   },
   {
-   "id": "r21",
+   "id": "r22",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -1069,7 +1083,7 @@
    }
   },
   {
-   "id": "r22",
+   "id": "r23",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -1083,7 +1097,7 @@
    }
   },
   {
-   "id": "r23",
+   "id": "r24",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -1097,7 +1111,7 @@
    }
   },
   {
-   "id": "r24",
+   "id": "r25",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -1111,7 +1125,7 @@
    }
   },
   {
-   "id": "r25",
+   "id": "r26",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -1125,7 +1139,7 @@
    }
   },
   {
-   "id": "r26",
+   "id": "r27",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -1139,7 +1153,7 @@
    }
   },
   {
-   "id": "r27",
+   "id": "r28",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -1153,7 +1167,7 @@
    }
   },
   {
-   "id": "r28",
+   "id": "r29",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -1167,7 +1181,7 @@
    }
   },
   {
-   "id": "r29",
+   "id": "r30",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -1314,6 +1328,20 @@
    "to_name": "text",
    "type": "labels",
    "value": {
+    "start": 422,
+    "end": 443,
+    "text": "yağ dokusu kirlenmesi",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
     "start": 447,
     "end": 459,
     "text": "serbest sıvı",
@@ -1323,7 +1351,7 @@
    }
   },
   {
-   "id": "r10",
+   "id": "r11",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -1337,7 +1365,7 @@
    }
   },
   {
-   "id": "r11",
+   "id": "r12",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -1351,7 +1379,21 @@
    }
   },
   {
-   "id": "r12",
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 569,
+    "end": 581,
+    "text": "Serbest hava",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r14",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -1365,7 +1407,7 @@
    }
   },
   {
-   "id": "r13",
+   "id": "r15",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -1379,7 +1421,7 @@
    }
   },
   {
-   "id": "r14",
+   "id": "r16",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -1393,7 +1435,7 @@
    }
   },
   {
-   "id": "r15",
+   "id": "r17",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -2130,6 +2172,20 @@
    "to_name": "text",
    "type": "labels",
    "value": {
+    "start": 814,
+    "end": 824,
+    "text": "enfeksiyon",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r30",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
     "start": 845,
     "end": 853,
     "text": "Patoloji",
@@ -2139,7 +2195,7 @@
    }
   },
   {
-   "id": "r30",
+   "id": "r31",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -2153,7 +2209,7 @@
    }
   },
   {
-   "id": "r31",
+   "id": "r32",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -2167,7 +2223,7 @@
    }
   },
   {
-   "id": "r32",
+   "id": "r33",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -2181,7 +2237,7 @@
    }
   },
   {
-   "id": "r33",
+   "id": "r34",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -2195,7 +2251,7 @@
    }
   },
   {
-   "id": "r34",
+   "id": "r35",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -2764,6 +2820,20 @@
    "to_name": "text",
    "type": "labels",
    "value": {
+    "start": 597,
+    "end": 604,
+    "text": "Lökosit",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r23",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
     "start": 616,
     "end": 619,
     "text": "CRP",
@@ -2773,7 +2843,7 @@
    }
   },
   {
-   "id": "r23",
+   "id": "r24",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -2787,7 +2857,7 @@
    }
   },
   {
-   "id": "r24",
+   "id": "r25",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -2801,7 +2871,7 @@
    }
   },
   {
-   "id": "r25",
+   "id": "r26",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -2815,7 +2885,7 @@
    }
   },
   {
-   "id": "r26",
+   "id": "r27",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -2829,7 +2899,7 @@
    }
   },
   {
-   "id": "r27",
+   "id": "r28",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -2843,7 +2913,7 @@
    }
   },
   {
-   "id": "r28",
+   "id": "r29",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -2857,7 +2927,7 @@
    }
   },
   {
-   "id": "r29",
+   "id": "r30",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -2871,7 +2941,7 @@
    }
   },
   {
-   "id": "r30",
+   "id": "r31",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -2885,7 +2955,7 @@
    }
   },
   {
-   "id": "r31",
+   "id": "r32",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -2899,7 +2969,7 @@
    }
   },
   {
-   "id": "r32",
+   "id": "r33",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -4622,9 +4692,9 @@
    "to_name": "text",
    "type": "labels",
    "value": {
-    "start": 612,
+    "start": 606,
     "end": 621,
-    "text": "ameliyatı",
+    "text": "kalça ameliyatı",
     "labels": [
      "İŞLEM"
     ]
@@ -4876,6 +4946,20 @@
    "to_name": "text",
    "type": "labels",
    "value": {
+    "start": 562,
+    "end": 571,
+    "text": "yaralanma",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r14",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
     "start": 591,
     "end": 596,
     "text": "yatış",
@@ -4885,7 +4969,7 @@
    }
   },
   {
-   "id": "r14",
+   "id": "r15",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -4899,7 +4983,7 @@
    }
   },
   {
-   "id": "r15",
+   "id": "r16",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -4913,7 +4997,7 @@
    }
   },
   {
-   "id": "r16",
+   "id": "r17",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -4927,7 +5011,7 @@
    }
   },
   {
-   "id": "r17",
+   "id": "r18",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -4941,7 +5025,7 @@
    }
   },
   {
-   "id": "r18",
+   "id": "r19",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -4955,7 +5039,7 @@
    }
   },
   {
-   "id": "r19",
+   "id": "r20",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -5618,20 +5702,6 @@
   },
   {
    "id": "r17",
-   "from_name": "label",
-   "to_name": "text",
-   "type": "labels",
-   "value": {
-    "start": 582,
-    "end": 590,
-    "text": "patoloji",
-    "labels": [
-     "İŞLEM"
-    ]
-   }
-  },
-  {
-   "id": "r18",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -6312,6 +6382,20 @@
    "to_name": "text",
    "type": "labels",
    "value": {
+    "start": 780,
+    "end": 797,
+    "text": "solunum sıkıntısı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
     "start": 838,
     "end": 848,
     "text": "02:40'taki",
@@ -6321,7 +6405,7 @@
    }
   },
   {
-   "id": "r18",
+   "id": "r19",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -6440,9 +6524,9 @@
    "to_name": "text",
    "type": "labels",
    "value": {
-    "start": 387,
+    "start": 382,
     "end": 394,
-    "text": "grafisi",
+    "text": "kalp grafisi",
     "labels": [
      "İŞLEM"
     ]
@@ -6510,6 +6594,20 @@
    "to_name": "text",
    "type": "labels",
    "value": {
+    "start": 519,
+    "end": 537,
+    "text": "kalp kasında hasar",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r13",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
     "start": 607,
     "end": 620,
     "text": "Acil Serviste",
@@ -6519,7 +6617,7 @@
    }
   },
   {
-   "id": "r13",
+   "id": "r14",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -6533,7 +6631,7 @@
    }
   },
   {
-   "id": "r14",
+   "id": "r15",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -6547,7 +6645,7 @@
    }
   },
   {
-   "id": "r15",
+   "id": "r16",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -6561,7 +6659,7 @@
    }
   },
   {
-   "id": "r16",
+   "id": "r17",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -8638,6 +8736,20 @@
    "to_name": "text",
    "type": "labels",
    "value": {
+    "start": 421,
+    "end": 447,
+    "text": "Alt segment transvers kesi",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r16",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
     "start": 651,
     "end": 667,
     "text": "Sefazolin 2 g IV",
@@ -8647,7 +8759,7 @@
    }
   },
   {
-   "id": "r16",
+   "id": "r17",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -8661,7 +8773,7 @@
    }
   },
   {
-   "id": "r17",
+   "id": "r18",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -8675,7 +8787,21 @@
    }
   },
   {
-   "id": "r18",
+   "id": "r19",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
+    "start": 725,
+    "end": 734,
+    "text": "kan kaybı",
+    "labels": [
+     "TANI"
+    ]
+   }
+  },
+  {
+   "id": "r20",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -9314,6 +9440,20 @@
    "to_name": "text",
    "type": "labels",
    "value": {
+    "start": 473,
+    "end": 480,
+    "text": "Lökosit",
+    "labels": [
+     "İŞLEM"
+    ]
+   }
+  },
+  {
+   "id": "r18",
+   "from_name": "label",
+   "to_name": "text",
+   "type": "labels",
+   "value": {
     "start": 492,
     "end": 495,
     "text": "CRP",
@@ -9323,7 +9463,7 @@
    }
   },
   {
-   "id": "r18",
+   "id": "r19",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -9337,7 +9477,7 @@
    }
   },
   {
-   "id": "r19",
+   "id": "r20",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -9351,7 +9491,7 @@
    }
   },
   {
-   "id": "r20",
+   "id": "r21",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -9365,7 +9505,7 @@
    }
   },
   {
-   "id": "r21",
+   "id": "r22",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -9379,7 +9519,7 @@
    }
   },
   {
-   "id": "r22",
+   "id": "r23",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -9393,7 +9533,7 @@
    }
   },
   {
-   "id": "r23",
+   "id": "r24",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -9407,7 +9547,7 @@
    }
   },
   {
-   "id": "r24",
+   "id": "r25",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -9421,7 +9561,7 @@
    }
   },
   {
-   "id": "r25",
+   "id": "r26",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -9435,7 +9575,7 @@
    }
   },
   {
-   "id": "r26",
+   "id": "r27",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -9449,7 +9589,7 @@
    }
   },
   {
-   "id": "r27",
+   "id": "r28",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -9463,7 +9603,7 @@
    }
   },
   {
-   "id": "r28",
+   "id": "r29",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -9477,7 +9617,7 @@
    }
   },
   {
-   "id": "r29",
+   "id": "r30",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -9491,7 +9631,7 @@
    }
   },
   {
-   "id": "r30",
+   "id": "r31",
    "from_name": "label",
    "to_name": "text",
    "type": "labels",
@@ -10187,8 +10327,8 @@
    "type": "labels",
    "value": {
     "start": 685,
-    "end": 705,
-    "text": "vankomisin 1 g IV 12",
+    "end": 702,
+    "text": "vankomisin 1 g IV",
     "labels": [
      "İLAÇ"
     ]

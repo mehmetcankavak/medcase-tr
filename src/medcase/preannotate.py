@@ -50,7 +50,7 @@ LEXICON: dict[str, list[str]] = {
         "primer perkütan koroner girişim", "perkütan koroner girişim", "balon dilatasyon", "triaj",
         "kardiyotokografi", "sezaryen", "pfannenstiel kesi", "spinal anestezi", "genel anestezi",
         "lokal anestezi", "apse drenaj", "debridman", "kültür", "antibiyogram", "cilt traksiyon",
-        "parsiyel kalça protez", "bipolar hemiartroplasti", "stent", "vizit",
+        "parsiyel kalça protez", "bipolar hemiartroplasti", "stent", "vizit", "lökosit", "kalp grafi", "kalça ameliyat", "alt segment transvers kesi",
     ],
     "TANI": [
         "karın ağrı", "ağrı", "bulantı", "kusma", "ateş", "yüksek ateş", "akut gastroenterit",
@@ -69,7 +69,7 @@ LEXICON: dict[str, list[str]] = {
         "miyokard hasar", "darlık", "fetal distres", "geç deselerasyon", "akıntı", "pürülan akıntı",
         "endurasyon", "ısı artış", "cerrahi alan enfeksiyon", "sezaryen sonrası cerrahi alan enfeksiyon",
         "yara enfeksiyon", "iltihap", "mrsa", "koleksiyon", "sıvı koleksiyon", "staphylococcus aureus",
-        "metisilin direnc",
+        "metisilin direnc", "enfeksiyon", "yaralanma", "solunum sıkıntı", "kalp kası hasar", "serbest hava", "yağ dokusu kirlenme", "kan kayb",
     ],
     "İLAÇ": [
         "parasetamol", "metoklopramid", "seftriakson", "metronidazol", "tramadol",
@@ -86,7 +86,7 @@ RELATIVE_DATES = ["ertesi gün", "aynı gün", "aynı akşam", "aynı gece", "o 
 # Token prefixes that look like a stem but are another word.
 # Words that start like a stem but are a different word: "hastane" is not "hasta".
 BLOCKED_PREFIXES = {"hasta": ("hastane", "hastalık", "hastalığ")}
-BLOCKED_PHRASES = [["ağrı", "kesici"], ["ağrı", "skor"]]
+BLOCKED_PHRASES = [["ağrı", "kesici"], ["ağrı", "skor"], ["travmatik", "patoloji"]]
 
 DATE_RE = re.compile(r"^\d{1,2}\.\d{1,2}\.\d{4}(?:['’]\w+)?$")
 TIME_RE = re.compile(r"^\d{1,2}:\d{2}(?:['’]\w+)?$")
@@ -199,6 +199,8 @@ def preannotate(text: str) -> list[tuple[int, int, str]]:
             j = end_idx
             while j < len(toks) and _is_dose_part(toks[j][0]):
                 j += 1
+                if _variants(toks[j - 1][0]) & ROUTES:
+                    break  # the route ends the dose: "IV 12 saatte bir" keeps "12" out
             while j > end_idx and toks[j - 1][0] == "/":
                 j -= 1
             end_idx = j
