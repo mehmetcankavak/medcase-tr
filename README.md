@@ -57,6 +57,26 @@ python scripts/train_crf.py --train data/splits/train.conll --test data/splits/t
 
 On Colab or Kaggle, open `notebooks/00_gpu_check.ipynb` first to confirm a GPU is available.
 
+## NER model comparison
+
+All models use the same case-level split, the same training fractions (learning curve) and
+entity-level F1 (seqeval). Neural models are run with 3 seeds and early stopping on dev F1.
+
+```bash
+F=data/annotated/*.conll
+python scripts/run_baselines.py   --conll $F --fracs 0.25 0.5 1.0 --out outputs/baselines.json
+python scripts/train_bilstm_crf.py --conll $F --seeds 13 42 87 --fracs 0.25 0.5 1.0 --out outputs/bilstm_crf.json
+python scripts/train_bert.py      --conll $F --model dbmdz/bert-base-turkish-cased --name BERTurk \
+    --seeds 13 42 87 --fracs 0.25 0.5 1.0 --out outputs/berturk.json
+python scripts/compare_ner.py outputs/*.json --out outputs/comparison
+```
+
+`notebooks/01_ner_models.ipynb` runs the whole comparison on a Colab T4 GPU, including error analysis.
+
+- `src/medcase/bilstm_crf.py`: character BiLSTM + word BiLSTM + CRF written from scratch (BIO-constrained Viterbi).
+- `src/medcase/bert_ner.py`: first-sub-word label alignment for BERTurk and BIO repair of predictions.
+- `src/medcase/ner_data.py`: shared split, learning-curve subsets, evaluation and prediction files.
+
 ## Evaluation
 
 - NER: entity-level F1 with `seqeval`, mean of 3 seeds.
